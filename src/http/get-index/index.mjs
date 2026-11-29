@@ -4,6 +4,16 @@ import matter from "gray-matter";
 import layout from "@architect/views/layout/layout.mjs";
 
 // Function to convert file name to a human-readable title
+function escapeHtml(value = "") {
+  return String(value).replace(/[&<>"']/g, (char) => ({
+    "&": "&amp;",
+    "<": "&lt;",
+    ">": "&gt;",
+    '"': "&quot;",
+    "'": "&#39;",
+  })[char]);
+}
+
 function convertToTitle(fileName) {
   return fileName
     .replace(/-/g, ' ') // Replace hyphens with spaces
@@ -87,11 +97,21 @@ export async function handler(req) {
 
       const timeline = [...projects].sort((a, b) => Number(a.releaseYear || 9999) - Number(b.releaseYear || 9999) || a.title.localeCompare(b.title));
       const timelineNumbers = new Map(timeline.map((project, index) => [project.fileName, index + 1]));
-      const sortedCards = projects
-        .sort((a, b) => a.title.localeCompare(b.title))
+      const sortedProjects = [...projects].sort((a, b) => a.title.localeCompare(b.title));
+      const sortedCards = sortedProjects
         .map((project) => buildCard({ ...project, number: timelineNumbers.get(project.fileName) }));
+      const apiGroups = new Map();
+      for (const project of sortedProjects) {
+        const api = (project.api || "").trim() || "Not specified";
+        if (!apiGroups.has(api)) apiGroups.set(api, []);
+        apiGroups.get(api).push(project);
+      }
+      const apiDirectory = [...apiGroups.entries()]
+        .sort(([a], [b]) => a.localeCompare(b))
+        .map(([api, groupedProjects]) => `<section class="api-group"><h2>${escapeHtml(api)}</h2><ul>${groupedProjects.map((project) => `<li><a href="/project/${encodeURIComponent(project.fileName)}">${escapeHtml(project.title)}</a></li>`).join("")}</ul></section>`)
+        .join("");
 
-      return `<section class="movie-gallery" aria-label="Movie project list">${sortedCards.join("")}</section><script>(function(){const sort=document.querySelector('.sort'),grid=document.querySelector('.movie-gallery');if(!sort||!grid)return;let mode='year';sort.setAttribute('role','button');sort.setAttribute('tabindex','0');sort.setAttribute('aria-label','Toggle sort order');const update=()=>{const cards=[...grid.querySelectorAll('.movie-card')];cards.sort((a,b)=>mode==='alpha'?a.dataset.title.localeCompare(b.dataset.title,undefined,{numeric:true}):Number(b.dataset.year)-Number(a.dataset.year));cards.forEach(card=>grid.appendChild(card));sort.firstChild.textContent=mode==='alpha'?'SORT: A–Z ':'SORT: RELEASE YEAR ';};sort.addEventListener('click',()=>{mode=mode==='year'?'alpha':'year';update()});sort.addEventListener('keydown',event=>{if(event.key==='Enter'||event.key===' '){event.preventDefault();sort.click()}});update()})();</script>`;
+      return `<section class="movie-gallery" aria-label="Movie project list">${sortedCards.join("")}</section><section class="api-directory" id="apis" aria-label="Projects grouped by web API"><h1>WEB APIS</h1><div class="api-groups">${apiDirectory}</div></section><script>(function(){const sort=document.querySelector('.sort'),grid=document.querySelector('.movie-gallery');if(!sort||!grid)return;let mode='year';sort.setAttribute('role','button');sort.setAttribute('tabindex','0');sort.setAttribute('aria-label','Toggle sort order');const update=()=>{const cards=[...grid.querySelectorAll('.movie-card')];cards.sort((a,b)=>mode==='alpha'?a.dataset.title.localeCompare(b.dataset.title,undefined,{numeric:true}):Number(b.dataset.year)-Number(a.dataset.year));cards.forEach(card=>grid.appendChild(card));sort.firstChild.textContent=mode==='alpha'?'SORT: A–Z ':'SORT: RELEASE YEAR ';};sort.addEventListener('click',()=>{mode=mode==='year'?'alpha':'year';update()});sort.addEventListener('keydown',event=>{if(event.key==='Enter'||event.key===' '){event.preventDefault();sort.click()}});update()})();</script>`;
     } catch (error) {
       console.error("Error reading project files:", error);
       return "<p>Error loading projects</p>";
