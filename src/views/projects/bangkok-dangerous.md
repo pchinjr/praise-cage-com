@@ -1,7 +1,7 @@
 ---
 imageUrl: "https://upload.wikimedia.org/wikipedia/en/e/ea/Bangkok_dangerous_2008_poster.jpg"
 ---
-### Project Title: "Bangkok Dangerous: Dynamic Styles with CSS Properties and Values API"
+### Title: "Bangkok Dangerous: Dynamic Styles with CSS Properties and Values API"
 
 #### Description:
 In this project, we combine the action-packed and atmospheric elements of *Bangkok Dangerous* with the functionality of the CSS Properties and Values API. *Bangkok Dangerous* follows Joe, a hitman on a mission in Bangkok, navigating through the city's dangers and complexities. Similarly, this project will create a dynamic and adaptable web page that changes its styles based on custom CSS properties, providing a visually engaging experience.

@@ -1,7 +1,7 @@
 ---
 imageUrl: "https://upload.wikimedia.org/wikipedia/en/8/8d/Deadfall-movie.jpg"
 ---
-### Project Title: **"Synth Heist: Musical Codes"**
+### Title: **"Synth Heist: Musical Codes"**
 
 ### Description:
 In "Deadfall," Nicolas Cage portrays Eddie, a character entangled in high-stakes con jobs and intense emotional drama. Drawing inspiration from Eddie's complex and over-the-top persona, "Synth Heist: Musical Codes" is an interactive web application that combines elements of music, cryptography, and role-playing. The application uses the Web MIDI API to allow users to input musical codes (melodies) on a virtual synthesizer, which then decrypt or encrypt secret messages based on the musical notes played.

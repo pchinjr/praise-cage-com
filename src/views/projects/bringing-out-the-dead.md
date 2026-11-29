@@ -3,7 +3,7 @@ imageUrl: "https://m.media-amazon.com/images/M/MV5BNGVjYjU5YzItYTVmMS00ZTUwLTkzM
 ---
 Absolutely, let's refine the project to focus on the functionalities we can achieve with just the standard Geolocation API and avoid needing any third-party API keys. We'll develop a comprehensive and self-contained solution suitable for training or demonstration purposes.
 
-### Project Title: **"Night Shift Navigator: Emergency Route Tracker"**
+### Title: **"Night Shift Navigator: Emergency Route Tracker"**
 
 ### Description:
 Drawing inspiration from "Bringing Out the Dead," where the protagonist navigates the challenging night shifts of an emergency medical service worker in a chaotic urban setting, "Night Shift Navigator: Emergency Route Tracker" is a web application designed to help paramedics and emergency responders track their routes and times. This application utilizes the Geolocation API to record the journey of emergency service vehicles during their shifts, providing insights into travel times, distances, and route efficiency.

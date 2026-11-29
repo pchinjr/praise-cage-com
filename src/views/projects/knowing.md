@@ -1,7 +1,7 @@
 ---
 imageUrl: "https://upload.wikimedia.org/wikipedia/en/0/08/Knowingposter08.jpg"
 ---
-### Project Title: "Knowing the Console: Uncovering Data with the Console API"
+### Title: "Knowing the Console: Uncovering Data with the Console API"
 
 #### Description:
 In this project, we merge the suspenseful and mysterious elements of *Knowing* with the powerful capabilities of the Console API. *Knowing* follows Professor John Koestler as he deciphers a cryptic message predicting catastrophic events. Similarly, this project will guide users through an interactive journey of uncovering hidden data and debugging information using the Console API, providing insights and revelations.

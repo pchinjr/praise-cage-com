@@ -1,7 +1,7 @@
 ---
 imageUrl: "https://upload.wikimedia.org/wikipedia/en/2/2e/Next_poster.jpg"
 ---
-### Project Title: "Future Vision: Screen Capture Insights with 'Next'"
+### Title: "Future Vision: Screen Capture Insights with 'Next'"
 
 #### Description:
 In this project, we merge the thrilling and predictive elements of Nicolas Cage's 2007 film *Next* with the capabilities of the Screen Capture API. *Next* follows Cris Johnson, a man with the ability to see two minutes into the future. Similarly, this project will enable users to capture and analyze their screen activities, providing insights and predictions based on the captured data.

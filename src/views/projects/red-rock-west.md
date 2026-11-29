@@ -1,7 +1,7 @@
 ---
 imageUrl: "https://m.media-amazon.com/images/M/MV5BYjY2MzA5NWEtZmM5ZS00ZGYwLTg2NjItOWQyYTk5YTI4ZWM3XkEyXkFqcGc@._V1_.jpg"
 ---
-### Project Title: **"Twisted Trails: Navigate Your Plot"**
+### Title: **"Twisted Trails: Navigate Your Plot"**
 
 ### Description:
 In "Red Rock West," Nicolas Cage plays Michael, a drifter mistaken for a hitman, leading to a series of mistaken identities and escalating events in a small town. Drawing from this theme of unexpected twists and mistaken identity, "Twisted Trails: Navigate Your Plot" is a web application designed for writers and filmmakers to plot out their stories with complex, branching narratives.

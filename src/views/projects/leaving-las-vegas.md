@@ -1,7 +1,7 @@
 ---
 imageUrl: "https://m.media-amazon.com/images/M/MV5BNDg3MDM5NTI0MF5BMl5BanBnXkFtZTcwNDY0NDk0NA@@._V1_.jpg"
 ---
-### Project Title: **"Echoes of Vegas: Memory Box"**
+### Title: **"Echoes of Vegas: Memory Box"**
 
 ### Description:
 Inspired by "Leaving Las Vegas," a film that explores themes of loss, memory, and self-destruction through the life of Ben Sanderson, played by Nicolas Cage, "Echoes of Vegas: Memory Box" is a web application designed to securely store and recall cherished memories. This project utilizes the Storage Access API to provide a safe and private way for users to store personal memories, photos, and notes in a digital format that emphasizes privacy and user consent.

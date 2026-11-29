@@ -1,7 +1,7 @@
 ---
 imageUrl: "https://upload.wikimedia.org/wikipedia/en/d/d4/Peggy_Sue_Got_Married.jpg"
 ---
-### Project Title: **"Nostalgic Notifications: Peggy Sue's Time Alerts"**
+### Title: **"Nostalgic Notifications: Peggy Sue's Time Alerts"**
 
 ### Description
 "Peggy Sue Got Married" features a narrative where the protagonist unexpectedly travels back in time to her high school years. Inspired by this, "Nostalgic Notifications" leverages the Web Notifications API to create a service that sends users reminders of their own past life events, encouraging them to reminisce or reconsider significant choices, much like Peggy Sue in the film.

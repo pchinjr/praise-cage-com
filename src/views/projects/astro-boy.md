@@ -1,7 +1,7 @@
 ---
 imageUrl: "https://upload.wikimedia.org/wikipedia/en/e/e0/Astro_boy_ver7.jpg"
 ---
-### Project Title: "Astro Boy: Secure Data Storage with Storage Access API"
+### Title: "Astro Boy: Secure Data Storage with Storage Access API"
 
 #### Description:
 In this project, we integrate the futuristic and high-tech world of *Astro Boy* with the capabilities of the Storage Access API. *Astro Boy* tells the story of a young robot navigating a technologically advanced world. Similarly, this project will enable users to securely manage access to storage data, enhancing privacy and control over stored information.

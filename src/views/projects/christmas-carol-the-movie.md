@@ -1,7 +1,7 @@
 ---
 imageUrl: "https://m.media-amazon.com/images/M/MV5BMTgzMDMyNDA0Nl5BMl5BanBnXkFtZTcwMzY0NjEzNA@@._V1_.jpg"
 ---
-### Project Title: **"Spirit Popovers: Interactive Christmas Carol"**
+### Title: **"Spirit Popovers: Interactive Christmas Carol"**
 
 ### Description:
 Inspired by "Christmas Carol: The Movie," where Nicolas Cage voices Jacob Marley, "Spirit Popovers: Interactive Christmas Carol" is a web application that uses the Popover API to provide an interactive reading experience of the classic Christmas story. This application enhances the storytelling by displaying popover messages at key points in the text, revealing insights or additional background about characters like Jacob Marley and other spirits, mirroring their ghostly visits in the story.

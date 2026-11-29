@@ -1,7 +1,7 @@
 ---
 imageUrl: "https://media.senscritique.com/media/000019240695/0/birdy.jpg"
 ---
-### Project Title: **"Birdy's Flight Paths: A Geolocation Journey"**
+### Title: **"Birdy's Flight Paths: A Geolocation Journey"**
 
 ### Description
 "Birdy," a film that delves deep into themes of trauma, freedom, and transformation through the metaphor of flight, presents a unique narrative about a Vietnam War veteran's struggle with reality and his deep bond with birds. In the project "Birdy's Flight Paths," the Geolocation API is utilized to create an interactive web experience that traces both metaphorical and literal journeys of freedom.

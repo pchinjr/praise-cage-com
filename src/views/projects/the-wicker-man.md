@@ -1,7 +1,7 @@
 ---
 imageUrl: "https://upload.wikimedia.org/wikipedia/en/f/fa/Wicker-man-poster.jpg"
 ---
-### Project Title: "The Wicker Worker: A Service Workers API Mystery"
+### Title: "The Wicker Worker: A Service Workers API Mystery"
 **Level:** Intermediate (Secure context required: https:// or http://localhost)
 
 #### Description:

@@ -2,7 +2,7 @@
 imageUrl: "https://upload.wikimedia.org/wikipedia/en/b/bd/Rumble_Fish.jpg"
 ---
 
-### Project Title: **"Highlighting Rumble Fish: Interactive Style Narratives"**
+### Title: **"Highlighting Rumble Fish: Interactive Style Narratives"**
 
 ### Description
 In the 1983 film "Rumble Fish," directed by Francis Ford Coppola, Nicolas Cage plays 'Smokey,' a character entwined in a complex narrative of youth rebellion and existential struggles, depicted in stark monochrome visuals. This project, "Highlighting Rumble Fish," creatively combines the film's theme of stark contrast and personal development with the CSS Custom Highlight API. This API allows developers to apply custom styling to text highlights within web applications, offering a metaphorical ‘highlight’ on life’s contrasting moments, similar to those faced by the characters in "Rumble Fish."

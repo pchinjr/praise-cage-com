@@ -1,7 +1,7 @@
 ---
 imageUrl: "https://upload.wikimedia.org/wikipedia/en/7/71/GhostRiderBigPoster.jpg"
 ---
-### Project Title: "Ghost Rider: Memory on Fire with Device Memory API"
+### Title: "Ghost Rider: Memory on Fire with Device Memory API"
 
 #### Description:
 In this project, we blend the fiery and supernatural elements of *Ghost Rider* with the functionality of the Device Memory API. *Ghost Rider* follows Johnny Blaze, a stunt motorcyclist who becomes the Ghost Rider, a spirit of vengeance. Similarly, this project will create a performance-optimized web experience that adapts based on the user's device memory, ensuring a smooth and fiery user experience even on devices with lower memory.

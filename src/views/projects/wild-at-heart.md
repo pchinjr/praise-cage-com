@@ -1,7 +1,7 @@
 ---
 imageUrl: 'https://upload.wikimedia.org/wikipedia/en/6/60/Wild_at_Heart_film_poster.jpg'
 ---
-### Project Title: **"Reckless Roads: Navigate with Heart"**
+### Title: **"Reckless Roads: Navigate with Heart"**
 
 ### Description:
 "Wild at Heart," featuring Nicolas Cage as Sailor, is a film about passionate love and wild journeys against a backdrop of danger and intrigue. Drawing from this narrative, "Reckless Roads: Navigate with Heart" is a web application that enhances the navigation experience based on the device’s capabilities, particularly focusing on travel through rugged or less-traveled paths.

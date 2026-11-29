@@ -1,7 +1,7 @@
 ---
 imageUrl: "https://upload.wikimedia.org/wikipedia/en/c/c7/Trespass2011poster.jpg"
 ---
-### Project Title: "Trespass: Interactive Security with Visual Viewport API"
+### Title: "Trespass: Interactive Security with Visual Viewport API"
 
 #### Description:
 In this project, we integrate the intense and suspenseful atmosphere of *Trespass* with the capabilities of the Visual Viewport API. *Trespass* follows a family that is taken hostage by a group of criminals, highlighting themes of security, vigilance, and response. Similarly, this project will allow users to monitor and interact with the viewport's dimensions and position, providing an interactive security feature for web applications.

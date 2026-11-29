@@ -1,7 +1,7 @@
 ---
 imageUrl: "https://m.media-amazon.com/images/M/MV5BNWYxNGZjMDgtOWRjMC00NTYwLWIwZjAtNjJlYmQ3MmZmOWQzXkEyXkFqcGc@._V1_.jpg"
 ---
-### Project Title: **"Criminal Clues: Interactive Crime Scene"**
+### Title: **"Criminal Clues: Interactive Crime Scene"**
 
 ### Description:
 Drawing inspiration from "Kiss of Death," where Nicolas Cage plays Little Junior Brown, a character deeply entangled in the criminal underworld, "Criminal Clues: Interactive Crime Scene" is an educational and interactive web application designed to teach users about forensic science through the exploration of crime scenes. Utilizing the UI Events API, this application enables users to interact with various elements within a digital crime scene to uncover clues and learn how forensic evidence is gathered and used in investigations.

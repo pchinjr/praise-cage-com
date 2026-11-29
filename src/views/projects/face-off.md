@@ -1,7 +1,7 @@
 ---
 imageUrl: 'https://upload.wikimedia.org/wikipedia/en/1/1c/FaceOff_poster.jpg'
 ---
-### Project Title: **"Identity Access: Permissions Gateway"**
+### Title: **"Identity Access: Permissions Gateway"**
 
 ### Description:
 Inspired by the dramatic identity swaps in "Face/Off," where characters assume each other's lives and privileges, "Identity Access: Permissions Gateway" is a web application that utilizes the Permissions API to manage and simulate access control based on user identities. This application allows users to experience how changing roles could affect their access to different levels of information or system functionalities, reflecting the thematic elements of identity and privilege seen in the film.

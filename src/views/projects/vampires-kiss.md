@@ -1,7 +1,7 @@
 ---
 imageUrl: "https://image.tmdb.org/t/p/original/fuiLIXVvqLhfMpwL8y2Q220uoBN.jpg"
 ---
-### Project Title: **"Nightly Narratives: A Vampire's Stream"**
+### Title: **"Nightly Narratives: A Vampire's Stream"**
 **Level:** Intermediate (Secure context required: https:// or http://localhost)
 
 ### Description:

@@ -1,7 +1,7 @@
 ---
 imageUrl: "https://upload.wikimedia.org/wikipedia/en/3/30/Kick-Ass_film_poster.jpg"
 ---
-### Project Title: "Kick-Ass: Power-Boosted Experience with Screen Wake Lock API"
+### Title: "Kick-Ass: Power-Boosted Experience with Screen Wake Lock API"
 
 #### Description:
 In this project, we integrate the action-packed and energetic world of *Kick-Ass* with the capabilities of the Screen Wake Lock API. *Kick-Ass* follows an ordinary teenager who becomes a real-life superhero, fighting crime with a blend of bravery and technology. Similarly, this project will ensure that your web application remains active and awake during critical tasks, leveraging the Screen Wake Lock API to prevent the screen from dimming or locking.

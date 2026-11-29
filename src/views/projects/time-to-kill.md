@@ -1,7 +1,7 @@
 ---
 imageUrl: "https://m.media-amazon.com/images/M/MV5BZTk5Njg4NzYtOTg5MC00NTU5LTlmMDctOGIyNjc3YmQ1YWNiXkEyXkFqcGc@._V1_.jpg"
 ---
-### Project Title: **"Measured Moments: Time to Resize"**
+### Title: **"Measured Moments: Time to Resize"**
 
 ### Description:
 "Time to Kill," starring Nicolas Cage as Enrico Silvestri, explores themes of destiny and consequence in a war-torn setting. Inspired by this narrative, "Measured Moments: Time to Resize" is a web application designed for historians and educators to explore and present historical timelines dynamically.

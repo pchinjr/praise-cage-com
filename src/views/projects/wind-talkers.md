@@ -1,7 +1,7 @@
 ---
 imageUrl: "https://www.moviemeter.com/images/cover/0/953.jpg?cb=1366924846"
 ---
-### Project Title: **"CodeGuard: Cryptic Counter Tracker"**
+### Title: **"CodeGuard: Cryptic Counter Tracker"**
 
 ### Description:
 Inspired by "Windtalkers," where Nicolas Cage plays Joe Enders, a Marine who protects a Navajo Code Talker during WWII, "CodeGuard: Cryptic Counter Tracker" is a web application designed to simulate the tracking and management of encoded messages. Utilizing the CSS Counter Styles API, this app provides a unique interface for users to encode and count the frequency of use of various elements in their messages, reflecting the cryptographic aspect of the Navajo code used in the film.

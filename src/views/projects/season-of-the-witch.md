@@ -1,7 +1,7 @@
 ---
 imageUrl: "https://upload.wikimedia.org/wikipedia/en/b/b0/Season_of_the_Witch.jpg"
 ---
-### Project Title: "Season of the Witch: Enchanted Web Animations with Houdini API"
+### Title: "Season of the Witch: Enchanted Web Animations with Houdini API"
 
 #### Description:
 In this project, we blend the mystical and adventurous elements of *Season of the Witch* with the capabilities of the Houdini API. *Season of the Witch* follows knights on a mission to transport a suspected witch to a monastery, dealing with themes of magic and the supernatural. Similarly, this project will enable users to create and control advanced web animations using the Houdini API, bringing a touch of enchantment to web design.

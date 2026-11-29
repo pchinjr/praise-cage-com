@@ -2,7 +2,7 @@
 imageUrl: "https://upload.wikimedia.org/wikipedia/en/7/7c/The_Ant_Bully_theatrical_poster.jpg"
 ---
 
-### Project Title: "The Ant Whisperer: Command the Colony with Web Speech API"
+### Title: "The Ant Whisperer: Command the Colony with Web Speech API"
 
 #### Description:
 In this project, we combine the adventurous and imaginative world of *The Ant Bully* with the capabilities of the Web Speech API. *The Ant Bully* tells the story of a young boy named Lucas who is shrunk down to ant size and learns to navigate and communicate within an ant colony. Similarly, this project will allow users to interact with a virtual ant colony through voice commands, leveraging the Web Speech API to recognize and respond to user inputs.

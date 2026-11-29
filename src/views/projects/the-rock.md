@@ -1,7 +1,7 @@
 ---
 imageUrl: "https://upload.wikimedia.org/wikipedia/en/8/82/The_Rock_%28movie%29.jpg"
 ---
-### Project Title: **"Alcatraz Escape: Tactical Training Simulator"**
+### Title: **"Alcatraz Escape: Tactical Training Simulator"**
 
 ### Description:
 The "Alcatraz Escape: Tactical Training Simulator" challenges players to navigate through a series of rooms within Alcatraz, each presenting unique puzzles and obstacles. The UI Events API is used to handle complex interactions like moving, picking up objects, and solving puzzles, allowing for a dynamic and responsive gaming experience. Players must use logic, strategy, and quick reflexes to advance through the game and ultimately escape the island.

@@ -1,7 +1,7 @@
 ---
 imageUrl: "https://upload.wikimedia.org/wikipedia/en/3/31/Raising-Arizona-Poster.jpg"
 ---
-### Project Title: **Desert Data Heist: Indexed Arizona**
+### Title: **Desert Data Heist: Indexed Arizona**
 
 ### Description:
 In the 1987 film "Raising Arizona," Nicolas Cage plays H.I. McDunnough, a reformed criminal who finds himself drawn back into a life of unusual schemes when he and his wife decide to kidnap a baby from a wealthy family. Drawing from the themes of theft and redemption, "Desert Data Heist: Indexed Arizona" is a web-based game that challenges players to 'steal' data in increasingly difficult scenarios while avoiding digital security measures.

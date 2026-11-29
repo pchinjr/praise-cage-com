@@ -1,7 +1,7 @@
 ---
 imageUrl: "https://m.media-amazon.com/images/M/MV5BMjNkYTQyNTItYzFkMi00MzhjLWEwZjQtZmZkM2JhMWQ1NjEyXkEyXkFqcGc@._V1_.jpg"
 ---
-### Project Title: **"Secrets Shared: Secure Messaging for VIPs"**
+### Title: **"Secrets Shared: Secure Messaging for VIPs"**
 
 ### Description:
 "Guarding Tess" features Nicolas Cage as Doug Chesnic, a Secret Service agent assigned to protect a former First Lady, showcasing themes of protection and confidentiality. Leveraging these themes, "Secrets Shared: Secure Messaging for VIPs" is a web application that uses the Web Share API to allow users to share important information securely and discreetly. This app is especially useful for individuals who need to maintain a high level of privacy in their communications, much like the security details surrounding VIPs.

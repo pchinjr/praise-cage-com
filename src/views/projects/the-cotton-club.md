@@ -2,7 +2,7 @@
 imageUrl: "https://upload.wikimedia.org/wikipedia/en/0/0b/Cotton_club.jpg"
 ---
 
-### Project Title: **"Jazz Push: Live Updates from The Cotton Club"**
+### Title: **"Jazz Push: Live Updates from The Cotton Club"**
 
 ### Description
 "The Cotton Club" (1984), set in the roaring 1920s, is a film filled with the glamour and danger of a famous Harlem jazz club, capturing the intertwined lives of musicians and mobsters. The project, "Jazz Push: Live Updates from The Cotton Club," uses the Push API to create an immersive experience that brings the lively atmosphere of the jazz era to users in real time. This web application allows users to subscribe to updates about live jazz events, similar to how audiences would have felt the anticipation and excitement of performances at The Cotton Club.

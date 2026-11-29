@@ -1,7 +1,7 @@
 ---
 imageUrl: "https://m.media-amazon.com/images/M/MV5BNTQ2ODEzNDktOTdhMy00NTdhLTljYmUtNTM0MmIzNWRhZGZjXkEyXkFqcGc@._V1_.jpg"
 ---
-### Project Title: **"Holiday Hideaway: Stealthy Shopping Guide"**
+### Title: **"Holiday Hideaway: Stealthy Shopping Guide"**
 
 ### Description:
 "Trapped in Paradise" is a comedy featuring Nicolas Cage as Bill Firpo, who, along with his brothers, gets stuck in a quirky small town during a heist gone wrong during the holiday season. The project, "Holiday Hideaway: Stealthy Shopping Guide," is inspired by the film's themes of misadventure and unexpected events, using the Page Visibility API to enhance the online holiday shopping experience with a twist.

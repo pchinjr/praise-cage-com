@@ -3,7 +3,7 @@ imageUrl: "https://m.media-amazon.com/images/M/MV5BZjZmOWU3MzEtZGMzNS00ZDdkLWIxN
 ---
 Certainly! Let's develop a fresh project concept that combines themes from "Honeymoon in Vegas" with a new standard Web API. Given the nature of the film, which involves high-stakes poker games and chaotic wedding plans, we can create an application that captures both the gambling and romantic elements of the storyline.
 
-### Project Title: **"Vegas Love Odds: Matchmaker Roulette"**
+### Title: **"Vegas Love Odds: Matchmaker Roulette"**
 
 ### Description:
 "Honeymoon in Vegas" follows Jack Singer, who ends up in a high-stakes poker game to win back his fiancée. Inspired by this blend of risk and romance, "Vegas Love Odds: Matchmaker Roulette" is a playful web application that combines the thrill of gambling with the excitement of romantic matchmaking. This app uses the Web Animations API to create a visually engaging "roulette" experience where users can 'spin' to find their compatibility with potential love interests based on fun and whimsical criteria.

@@ -1,7 +1,7 @@
 ---
 imageUrl: "https://upload.wikimedia.org/wikipedia/en/9/92/Lordofwar.jpg"
 ---
-### Project Title: "Lord of War: Global Network Insights with Network Information API"
+### Title: "Lord of War: Global Network Insights with Network Information API"
 
 #### Description
 "Lord of War" (2005) stars Nicolas Cage as Yuri Orlov, an arms dealer who navigates the complex and dangerous world of international arms trafficking. This project, "Global Network Insights," uses the **Network Information API** to create an interactive application that provides insights into network conditions and connectivity, reflecting Yuri's need to stay connected and informed in a high-stakes environment.

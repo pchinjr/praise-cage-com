@@ -2,7 +2,7 @@
 imageUrl: "https://upload.wikimedia.org/wikipedia/en/a/a0/Poster_of_the_movie_Sonny.jpg"
 ---
 
-### Project Title: "Sonny's Sonic Reflections with Web Audio API"
+### Title: "Sonny's Sonic Reflections with Web Audio API"
 
 #### Description
 In the film "Sonny" (2002), directed by Nicolas Cage, the story follows Sonny (played by James Franco), a former male prostitute trying to escape his past and start anew. This project, "Sonny's Sonic Reflections with Web Audio API," uses the Web Audio API to create a unique application where users can input their thoughts, and the application will convert the text to speech, reflecting the emotional and auditory journey akin to Sonny's own reflections throughout the film.

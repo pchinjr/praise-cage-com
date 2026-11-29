@@ -1,7 +1,7 @@
 ---
 imageUrl: "https://upload.wikimedia.org/wikipedia/en/d/df/Justice-poster-nicolas-cage.jpg"
 ---
-### Project Title: "Seeking Justice: Navigating Through History with the History API"
+### Title: "Seeking Justice: Navigating Through History with the History API"
 
 #### Description:
 In this project, we integrate the thrilling and suspenseful narrative of *Seeking Justice* with the capabilities of the History API. *Seeking Justice* follows a man who becomes involved with a vigilante group after his wife is attacked, delving into themes of revenge and justice. Similarly, this project will allow users to navigate through a web application's history, providing a seamless and intuitive user experience.

@@ -2,7 +2,7 @@
 imageUrl: "https://m.media-amazon.com/images/M/MV5BNmEzZjIzYzQtOGI0MS00NmQ5LWFmYjktYTEwNTUxNDhmY2IzXkEyXkFqcGc%40._V1_.jpg"
 ---
 
-### Project Title: **"Shadow Trace: Digital Footprint Analyzer"**
+### Title: **"Shadow Trace: Digital Footprint Analyzer"**
 
 ### Description:
 Inspired by "8MM," where Nicolas Cage's character, Tom Welles, delves into the dark underworld of illegal activities to uncover the truth behind a mysterious film, "Shadow Trace: Digital Footprint Analyzer" is a web application that uses the DOM (Document Object Model) API to help users understand and visualize the trail of digital footprints they leave while browsing online. This tool aims to educate users about privacy and security by showing how easily one's actions can be tracked on the web.

@@ -1,7 +1,7 @@
 ---
 imageUrl: "https://upload.wikimedia.org/wikipedia/en/1/12/Movie_national_treasure.JPG"
 ---
-### Project Title: "National Treasure: Animated Clues with Web Animations API"
+### Title: "National Treasure: Animated Clues with Web Animations API"
 
 #### Description
 In "National Treasure" (2004), Nicolas Cage stars as Benjamin Franklin Gates, a treasure hunter on a quest to uncover hidden secrets and historical artifacts. This project, "Animated Clues," utilizes the **Web Animations API** to create an interactive web application where users can reveal and animate clues, reflecting the adventure and excitement of treasure hunting as seen in the movie.

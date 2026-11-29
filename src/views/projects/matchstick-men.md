@@ -1,7 +1,7 @@
 ---
 imageUrl: "https://upload.wikimedia.org/wikipedia/en/8/8e/Matchstick_Men.jpg"
 ---
-### Project Title: "Matchstick Men Monitoring: Intersection Observer API"
+### Title: "Matchstick Men Monitoring: Intersection Observer API"
 
 #### Description
 In "Matchstick Men" (2003), Nicolas Cage plays Roy Waller, a con artist struggling with obsessive-compulsive disorder (OCD) and a complicated relationship with his estranged daughter. This project, "Matchstick Men Monitoring," uses the **Intersection Observer API** to create a web application that monitors and tracks elements on the screen, reflecting Roy's meticulous attention to detail and need for control.

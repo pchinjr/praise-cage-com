@@ -1,7 +1,7 @@
 ---
 imageUrl: "https://upload.wikimedia.org/wikipedia/en/1/1d/Conairinternational.jpg"
 ---
-### Project Title: **"Flight Load: Adaptive Content Delivery"**
+### Title: **"Flight Load: Adaptive Content Delivery"**
 
 ### Description:
 Inspired by "Con Air," where Nicolas Cage plays Cameron Poe, a paroled inmate aboard a transport plane that gets hijacked, "Flight Load: Adaptive Content Delivery" is a web application designed to optimize media delivery based on device capabilities. This concept mirrors the resource constraints and adaptive strategies in the film's plot, where characters must navigate a tense and dynamic environment.

@@ -1,7 +1,7 @@
 ---
 imageUrl: "https://m.media-amazon.com/images/M/MV5BZDAxZTM1MGMtZmE1ZC00ZjliLTgwNzYtMThmY2E5NmUxZTA2XkEyXkFqcGc@._V1_.jpg"
 ---
-### Project Title: **"Lucky Break: A Charitable Web Component"**
+### Title: **"Lucky Break: A Charitable Web Component"**
 
 ### Description:
 "It Could Happen to You," starring Nicolas Cage as Charlie Lang, tells the story of a New York cop who promises to share his lottery winnings with a waitress if his ticket wins. Inspired by the themes of luck and generosity in the film, "Lucky Break: A Charitable Web Component" is a web application that allows users to create and embed custom charity donation buttons on their sites or blogs.

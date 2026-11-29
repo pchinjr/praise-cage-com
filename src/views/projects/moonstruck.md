@@ -1,7 +1,7 @@
 ---
 imageUrl: "https://upload.wikimedia.org/wikipedia/en/7/7d/Chermoonstruck.jpg"
 ---
-### Project Title: **"Moonstruck Messages: Love Notes through Channels"**
+### Title: **"Moonstruck Messages: Love Notes through Channels"**
 
 ### Description:
 In the enchanting 1987 film "Moonstruck," Nicolas Cage portrays Ronny Cammareri, a passionate and somewhat eccentric man who falls deeply in love with Loretta Castorini. Inspired by the heartfelt and whimsical exchanges between Ronny and Loretta, "Moonstruck Messages: Love Notes through Channels" is a web application designed to rekindle the romance of handwritten notes in a digital format.

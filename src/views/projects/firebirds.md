@@ -1,7 +1,7 @@
 ---
 imageUrl: "https://upload.wikimedia.org/wikipedia/en/5/54/Firebirdsposter.jpg"
 ---
-### Project Title: **"Combat Charge: Tactical Energy Management"**
+### Title: **"Combat Charge: Tactical Energy Management"**
 
 ### Description:
 In the 1990 film "Fire Birds," Nicolas Cage portrays Jake Preston, an Apache helicopter pilot training to combat powerful drug cartels. Reflecting the high-energy, high-stakes atmosphere of the movie, "Combat Charge: Tactical Energy Management" is a web application designed for energy management in high-demand situations, ideal for gamers or professionals using energy-intensive applications.

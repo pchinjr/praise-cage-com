@@ -1,7 +1,7 @@
 ---
 imageUrl: "https://upload.wikimedia.org/wikipedia/en/7/7b/Grindhouse_%282007%29.png"
 ---
-### Project Title: "Grindhouse Audio Experience: Interactive Media Control with Media Session API"
+### Title: "Grindhouse Audio Experience: Interactive Media Control with Media Session API"
 
 #### Description:
 In this project, we blend the gritty and intense atmosphere of *Grindhouse* with the interactive capabilities of the Media Session API. *Grindhouse* is a double feature film presenting two full-length feature movies written by Quentin Tarantino and Robert Rodriguez. Your task is to create an immersive audio experience that allows users to control media playback through an interactive interface, inspired by the grindhouse cinema style.

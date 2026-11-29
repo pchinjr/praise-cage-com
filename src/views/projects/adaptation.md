@@ -2,7 +2,7 @@
 imageUrl: "https://upload.wikimedia.org/wikipedia/en/5/5e/Adaptation._film.jpg"
 ---
 
-### Project Title: "Adaptation Achievements: Badging API with 'Adaptation'"
+### Title: "Adaptation Achievements: Badging API with 'Adaptation'"
 
 #### Description
 In the film "Adaptation" (2002), Nicolas Cage portrays Charlie Kaufman, a screenwriter grappling with the challenges of adapting a book into a screenplay. This project, "Adaptation Achievements," uses the **Badging API** to create an application that awards users virtual badges as they complete creative writing tasks or milestones. Just as Charlie struggles and overcomes various obstacles in his creative process, users can earn badges that represent their progress and achievements.

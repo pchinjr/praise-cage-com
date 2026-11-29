@@ -1,7 +1,7 @@
 ---
 imageUrl: "https://m.media-amazon.com/images/M/MV5BODliOTZmNTYtODk2OC00ZjQ0LTljZGEtNTViZjJkNjhlNmMzXkEyXkFqcGc@._V1_.jpg"
 ---
-### Project Title: **Rowing Towards Glory: Wakeful Waters**
+### Title: **Rowing Towards Glory: Wakeful Waters**
 
 ### Description:
 In the 1986 film "The Boy in Blue," Nicolas Cage portrays Ned Hanlan, a legendary rower who overcomes numerous challenges to achieve greatness in the sport. This coding project, "Rowing Towards Glory: Wakeful Waters," mirrors the perseverance and relentless drive of Hanlan by integrating the Screen Wake Lock API to create a motivational web application designed for athletes, particularly rowers, who practice long hours.

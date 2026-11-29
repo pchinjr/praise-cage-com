@@ -1,7 +1,7 @@
 ---
 imageUrl: 'https://upload.wikimedia.org/wikipedia/en/e/e1/City_Of_Angels.jpg'
 ---
-### Project Title: **"Heavenly Scripts: Angelic Font Styler"**
+### Title: **"Heavenly Scripts: Angelic Font Styler"**
 
 ### Description:
 Inspired by the spiritual and transcendent themes of "City of Angels," where Nicolas Cage plays an angel experiencing the mortal world, "Heavenly Scripts: Angelic Font Styler" is a web application that allows users to experiment with text using a range of ethereal and angelic font styles. Utilizing the CSS Font Loading API, this application dynamically loads various custom fonts that convey a sense of divinity or otherworldliness, providing users the tools to create inspirational quotes, messages, or any text content that resonates with the heavenly aesthetic.

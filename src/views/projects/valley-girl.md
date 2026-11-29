@@ -2,7 +2,7 @@
 imageUrl: "https://upload.wikimedia.org/wikipedia/en/c/c8/Valley_girl_poster.jpg"
 ---
 
-### Project Title: 
+### Title: 
 **"Memory Lane: Storing Your 80s Memories with Valley Girl"**
 
 ### Description:

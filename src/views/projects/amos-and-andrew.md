@@ -1,7 +1,7 @@
 ---
 imageUrl: "https://m.media-amazon.com/images/M/MV5BNWE3ODk2YmEtNDhiMC00OTE0LWIyNzctYjkxZDllNjY1NzIyXkEyXkFqcGc@._V1_.jpg"
 ---
-### Project Title: **"Misunderstood Movements: A Sensor-Driven Story"**
+### Title: **"Misunderstood Movements: A Sensor-Driven Story"**
 
 ### Description:
 "Amos & Andrew" revolves around themes of mistaken identity and racial stereotypes, with Nicolas Cage playing Amos Odell, a small-time thief caught in a comedic case of mistaken identity. Inspired by these themes, "Misunderstood Movements: A Sensor-Driven Story" is an interactive web application that uses the Sensor API to create a narrative-driven game. The game challenges players to navigate through various scenarios based on sensor inputs that detect their movements, reflecting the misunderstandings and chaotic situations similar to those experienced by the characters in the film.

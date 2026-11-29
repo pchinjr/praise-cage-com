@@ -1,7 +1,7 @@
 ---
 imageUrl: "https://image.tmdb.org/t/p/w500/h66HtgcL1fNa4LePZPHr7gh2JWX.jpg"
 ---
-### Project Title: **"Melodies of War: Interactive Mandolin Composer"**
+### Title: **"Melodies of War: Interactive Mandolin Composer"**
 
 ### Description:
 Inspired by "Captain Corelli's Mandolin," where Nicolas Cage plays an Italian officer with a passion for music during WWII, "Melodies of War: Interactive Mandolin Composer" is a web application that uses the Web MIDI API to allow users to compose and play mandolin music interactively. This application combines the historical backdrop and emotional depth of the film with the functionality of MIDI devices, providing users with a platform to explore musical creativity and expression.

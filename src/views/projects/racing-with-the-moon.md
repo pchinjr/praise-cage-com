@@ -2,7 +2,7 @@
 imageUrl: "https://upload.wikimedia.org/wikipedia/en/f/f7/Racing_with_the_moon.jpg"
 ---
 
-### Project Title: **"Whispers of the Past: Narrated Scenes from Racing with the Moon"**
+### Title: **"Whispers of the Past: Narrated Scenes from Racing with the Moon"**
 
 ### Description
 "Racing with the Moon" captures the essence of life on the home front during World War II, focusing on the personal stories of young love and the imminent separation caused by war. Leveraging the Web Speech API, the project "Whispers of the Past" reimagines this historical narrative by providing an interactive audio storytelling experience. Users can select scenes or dialogues from the film, which are then narrated using the text-to-speech capabilities of the Web Speech API. This application allows users to explore the emotional depth of the film through a different sensory medium, enhancing engagement through auditory storytelling.
