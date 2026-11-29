@@ -45,7 +45,7 @@ export async function handler(req) {
       : `<div class="placeholder-poster" role="img" aria-label="Coming soon placeholder for ${title}">
           <span>Coming Soon</span>
         </div>`;
-    return `<style>.controls .control{display:none}.controls{gap:0}</style>
+    return `<style>.controls .control{display:none}.controls{gap:0}.sort-select{border:0;background:transparent;color:#121212;font:inherit;font-weight:800;letter-spacing:.06em;text-transform:uppercase;cursor:pointer;padding:8px 24px 8px 0}</style><script>document.addEventListener('DOMContentLoaded',()=>{const sort=document.querySelector('.sort');if(!sort||sort.dataset.selectReady)return;sort.dataset.selectReady='true';const select=document.createElement('select');select.className='sort-select';select.innerHTML='<option value="year">SORT: RELEASE YEAR</option><option value="alpha">SORT: A–Z</option>';sort.replaceWith(select);const grid=document.querySelector('.movie-gallery');select.addEventListener('change',()=>{const cards=[...grid.querySelectorAll('.movie-card')];cards.sort((a,b)=>select.value==='alpha'?a.dataset.title.localeCompare(b.dataset.title,undefined,{numeric:true}):Number(b.dataset.year)-Number(a.dataset.year));cards.forEach(card=>grid.appendChild(card))})});</script>
       <article class="movie-card${hasImage ? "" : " placeholder"}" data-title="${title.toLowerCase()}" data-year="${releaseYear || 0}">
         <a href="/project/${fileName}" class="movie-card-link">
           <div class="poster">
