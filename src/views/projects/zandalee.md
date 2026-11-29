@@ -1,5 +1,7 @@
 ---
-imageUrl: "https://m.media-amazon.com/images/M/MV5BYzNjZDU3OGMtZmYxNy00MGE3LTkyMTgtZDFkYWJlZGU3MjllXkEyXkFqcGc@._V1_.jpg"
+imageUrl: >-
+  https://m.media-amazon.com/images/M/MV5BYzNjZDU3OGMtZmYxNy00MGE3LTkyMTgtZDFkYWJlZGU3MjllXkEyXkFqcGc@._V1_.jpg
+releaseYear: 1991
 ---
 ### **Title: Chromatic Canvas Confessions**
 

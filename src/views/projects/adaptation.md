@@ -1,5 +1,6 @@
 ---
-imageUrl: "https://upload.wikimedia.org/wikipedia/en/5/5e/Adaptation._film.jpg"
+imageUrl: 'https://upload.wikimedia.org/wikipedia/en/5/5e/Adaptation._film.jpg'
+releaseYear: 2002
 ---
 
 ### Title: "Adaptation Achievements: Badging API with 'Adaptation'"

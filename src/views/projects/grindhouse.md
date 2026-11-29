@@ -1,5 +1,6 @@
 ---
-imageUrl: "https://upload.wikimedia.org/wikipedia/en/7/7b/Grindhouse_%282007%29.png"
+imageUrl: 'https://upload.wikimedia.org/wikipedia/en/7/7b/Grindhouse_%282007%29.png'
+releaseYear: 2007
 ---
 ### Title: "Grindhouse Audio Experience: Interactive Media Control with Media Session API"
 

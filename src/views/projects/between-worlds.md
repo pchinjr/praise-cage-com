@@ -1,5 +1,6 @@
 ---
-imageUrl: "https://upload.wikimedia.org/wikipedia/en/1/1a/Between_Worlds_poster.jpg"
+imageUrl: 'https://upload.wikimedia.org/wikipedia/en/1/1a/Between_Worlds_poster.jpg'
+releaseYear: 2018
 ---
 ### **Title: Beyond Realities with Between Worlds and Performance API**
 

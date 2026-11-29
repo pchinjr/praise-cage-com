@@ -1,5 +1,6 @@
 ---
-imageUrl: "https://upload.wikimedia.org/wikipedia/en/b/b8/Pay_The_Ghost_Poster.jpg"
+imageUrl: 'https://upload.wikimedia.org/wikipedia/en/b/b8/Pay_The_Ghost_Poster.jpg'
+releaseYear: 2015
 ---
 ### **Title: Speak to the Spirits with Pay the Ghost and Web Speech API**
 

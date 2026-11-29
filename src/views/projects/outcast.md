@@ -1,5 +1,7 @@
 ---
-imageUrl: "https://m.media-amazon.com/images/M/MV5BODk0MTE3ODg5MV5BMl5BanBnXkFtZTgwNDMwMjEyNDE@._V1_.jpg"
+imageUrl: >-
+  https://m.media-amazon.com/images/M/MV5BODk0MTE3ODg5MV5BMl5BanBnXkFtZTgwNDMwMjEyNDE@._V1_.jpg
+releaseYear: 2014
 ---
 ### **Title: Exile Strategy Drag Board**
 

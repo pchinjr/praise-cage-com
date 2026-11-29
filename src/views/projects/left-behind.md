@@ -1,5 +1,6 @@
 ---
-imageUrl: "https://upload.wikimedia.org/wikipedia/en/7/70/Left_Behind_film_poster.jpg"
+imageUrl: 'https://upload.wikimedia.org/wikipedia/en/7/70/Left_Behind_film_poster.jpg'
+releaseYear: 2014
 ---
 ### **Title: Task Redemption with Left Behind and Prioritized Task Scheduling API**
 

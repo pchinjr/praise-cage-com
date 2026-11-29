@@ -1,5 +1,6 @@
 ---
-imageUrl: "https://image.tmdb.org/t/p/w500/h66HtgcL1fNa4LePZPHr7gh2JWX.jpg"
+imageUrl: 'https://image.tmdb.org/t/p/w500/h66HtgcL1fNa4LePZPHr7gh2JWX.jpg'
+releaseYear: 2001
 ---
 ### Title: **"Melodies of War: Interactive Mandolin Composer"**
 

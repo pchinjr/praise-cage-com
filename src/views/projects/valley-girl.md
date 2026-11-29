@@ -1,5 +1,6 @@
 ---
-imageUrl: "https://upload.wikimedia.org/wikipedia/en/c/c8/Valley_girl_poster.jpg"
+imageUrl: 'https://upload.wikimedia.org/wikipedia/en/c/c8/Valley_girl_poster.jpg'
+releaseYear: 1983
 ---
 
 ### Title: 

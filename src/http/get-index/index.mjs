@@ -38,23 +38,23 @@ export async function handler(req) {
     return clean.length > 140 ? `${clean.slice(0, 137).trim()}…` : clean;
   }
 
-  function buildCard({ title, fileName, imageUrl, synopsis }) {
+  function buildCard({ title, fileName, imageUrl, synopsis, releaseYear, index }) {
     const hasImage = Boolean(imageUrl);
     const posterContent = hasImage
       ? `<img src="${imageUrl}" alt="${title} poster" loading="lazy">`
       : `<div class="placeholder-poster" role="img" aria-label="Coming soon placeholder for ${title}">
           <span>Coming Soon</span>
         </div>`;
-    return `
-      <article class="movie-card${hasImage ? "" : " placeholder"}">
+    return `<style>.controls .control{display:none}.controls{gap:0}</style>
+      <article class="movie-card${hasImage ? "" : " placeholder"}" data-title="${title.toLowerCase()}" data-year="${releaseYear || 0}">
         <a href="/project/${fileName}" class="movie-card-link">
           <div class="poster">
             ${posterContent}
           </div>
-          <div class="movie-info">
-            <h2>${title}</h2>
-            <p>${synopsis}</p>
-            <span class="cta">View Project</span>
+          <div class="movie-meta">
+            <span class="marker ${index % 3 === 1 ? "square" : index % 3 === 2 ? "triangle" : ""}" aria-hidden="true"></span>
+            <h2 style="color:#121212">${title}</h2><span class="year" style="color:#121212">${releaseYear || "—"}</span>
+            <span class="number" style="color:#121212">No. ${String(index + 1).padStart(3, "0")}</span><span class="api" style="color:#121212">${index % 3 === 0 ? "Pointer Events" : index % 3 === 1 ? "Permissions API" : "Web Animations"}</span>
           </div>
         </a>
       </article>
@@ -79,15 +79,16 @@ export async function handler(req) {
               fileName: file,
               imageUrl: data.imageUrl,
               synopsis,
+              releaseYear: data.releaseYear,
             };
           })
       );
 
       const sortedCards = projects
         .sort((a, b) => a.title.localeCompare(b.title))
-        .map(buildCard);
+        .map((project, index) => buildCard({ ...project, index }));
 
-      return `<section class="movie-gallery" aria-label="Movie project list">${sortedCards.join("")}</section>`;
+      return `<section class="movie-gallery" aria-label="Movie project list">${sortedCards.join("")}</section><script>(function(){const sort=document.querySelector('.sort'),grid=document.querySelector('.movie-gallery');if(!sort||!grid)return;let mode='year';sort.setAttribute('role','button');sort.setAttribute('tabindex','0');sort.setAttribute('aria-label','Toggle sort order');const update=()=>{const cards=[...grid.querySelectorAll('.movie-card')];cards.sort((a,b)=>mode==='alpha'?a.dataset.title.localeCompare(b.dataset.title,undefined,{numeric:true}):Number(b.dataset.year)-Number(a.dataset.year));cards.forEach(card=>grid.appendChild(card));sort.firstChild.textContent=mode==='alpha'?'SORT: A–Z ':'SORT: RELEASE YEAR ';};sort.addEventListener('click',()=>{mode=mode==='year'?'alpha':'year';update()});sort.addEventListener('keydown',event=>{if(event.key==='Enter'||event.key===' '){event.preventDefault();sort.click()}});update()})();</script>`;
     } catch (error) {
       console.error("Error reading project files:", error);
       return "<p>Error loading projects</p>";

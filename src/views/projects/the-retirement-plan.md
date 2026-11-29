@@ -1,5 +1,6 @@
 ---
-imageUrl: "https://upload.wikimedia.org/wikipedia/en/c/cf/Retirement_Plan_film_poster.png"
+imageUrl: 'https://upload.wikimedia.org/wikipedia/en/c/cf/Retirement_Plan_film_poster.png'
+releaseYear: 2023
 ---
 ### **Title: Secure Locations with The Retirement Plan and Geolocation API**
 

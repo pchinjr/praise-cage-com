@@ -1,5 +1,7 @@
 ---
-imageUrl: "https://m.media-amazon.com/images/M/MV5BOGQ0YzA4ZTAtZjlmYS00ZGU3LTg2MGItYmI2MzQ5MDY4YWE3XkEyXkFqcGc@._V1_.jpg"
+imageUrl: >-
+  https://m.media-amazon.com/images/M/MV5BOGQ0YzA4ZTAtZjlmYS00ZGU3LTg2MGItYmI2MzQ5MDY4YWE3XkEyXkFqcGc@._V1_.jpg
+releaseYear: 2026
 ---
 ### **Title: Franchise Field Visualizer**
 

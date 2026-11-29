@@ -1,5 +1,6 @@
 ---
-imageUrl: "https://img.aullidos.com/imagenes/caratulas/willys-wonderland.jpg"
+imageUrl: 'https://img.aullidos.com/imagenes/caratulas/willys-wonderland.jpg'
+releaseYear: 2021
 ---
 ### **Title: Animatronic Battle Logs with Willy's Wonderland and Console API**
 

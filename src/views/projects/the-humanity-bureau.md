@@ -1,5 +1,6 @@
 ---
-imageUrl: "https://upload.wikimedia.org/wikipedia/en/6/69/The_Humanity_Bureau_poster.jpg"
+imageUrl: 'https://upload.wikimedia.org/wikipedia/en/6/69/The_Humanity_Bureau_poster.jpg'
+releaseYear: 2017
 ---
 ### **Title: Stream of Truth with The Humanity Bureau and Insertable Streams for MediaStreamTrack API**
 **Level:** Advanced (Secure context required: https:// or http://localhost)

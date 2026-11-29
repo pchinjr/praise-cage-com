@@ -1,5 +1,7 @@
 ---
-imageUrl: "https://m.media-amazon.com/images/M/MV5BYjY2MzA5NWEtZmM5ZS00ZGYwLTg2NjItOWQyYTk5YTI4ZWM3XkEyXkFqcGc@._V1_.jpg"
+imageUrl: >-
+  https://m.media-amazon.com/images/M/MV5BYjY2MzA5NWEtZmM5ZS00ZGYwLTg2NjItOWQyYTk5YTI4ZWM3XkEyXkFqcGc@._V1_.jpg
+releaseYear: 1993
 ---
 ### Title: **"Twisted Trails: Navigate Your Plot"**
 

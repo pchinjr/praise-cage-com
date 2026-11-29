@@ -1,5 +1,6 @@
 ---
-imageUrl: "https://upload.wikimedia.org/wikipedia/en/2/2f/Ghost_Rider_2_Poster.jpg"
+imageUrl: 'https://upload.wikimedia.org/wikipedia/en/2/2f/Ghost_Rider_2_Poster.jpg'
+releaseYear: 2011
 ---
 ### Title: "Ghost Rider: Spirit of Vengeance - High-Performance Media with WebCodecs API"
 **Level:** Advanced (Secure context required: https:// or http://localhost)

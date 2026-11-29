@@ -1,5 +1,7 @@
 ---
-imageUrl: "https://m.media-amazon.com/images/M/MV5BYjgwYzA1NWMtNDYyZi00ZGQyLWI5NTktMDYwZjE2OTIwZWEwXkEyXkFqcGc@._V1_.jpg"
+imageUrl: >-
+  https://m.media-amazon.com/images/M/MV5BYjgwYzA1NWMtNDYyZi00ZGQyLWI5NTktMDYwZjE2OTIwZWEwXkEyXkFqcGc@._V1_.jpg
+releaseYear: 2027
 ---
 ### **Title: True Detective Evidence Wall**
 

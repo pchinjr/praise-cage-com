@@ -1,5 +1,6 @@
 ---
-imageUrl: "https://upload.wikimedia.org/wikipedia/en/8/82/The_Rock_%28movie%29.jpg"
+imageUrl: 'https://upload.wikimedia.org/wikipedia/en/8/82/The_Rock_%28movie%29.jpg'
+releaseYear: 1996
 ---
 ### Title: **"Alcatraz Escape: Tactical Training Simulator"**
 

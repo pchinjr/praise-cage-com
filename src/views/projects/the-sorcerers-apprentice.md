@@ -1,5 +1,6 @@
 ---
-imageUrl: "https://upload.wikimedia.org/wikipedia/en/1/1c/Sorcerers_apprentice_poster.jpg"
+imageUrl: 'https://upload.wikimedia.org/wikipedia/en/1/1c/Sorcerers_apprentice_poster.jpg'
+releaseYear: 2010
 ---
 ### Title: "The Sorcerer's Apprentice: Magical File Management with File System API"
 **Level:** Intermediate (Secure context required: https:// or http://localhost)

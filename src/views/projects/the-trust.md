@@ -1,5 +1,6 @@
 ---
-imageUrl: "https://upload.wikimedia.org/wikipedia/en/e/ea/The_Trust_poster.jpg"
+imageUrl: 'https://upload.wikimedia.org/wikipedia/en/e/ea/The_Trust_poster.jpg'
+releaseYear: 2016
 ---
 ### **Title: Trustworthy Access with The Trust and WebOTP API**
 

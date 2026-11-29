@@ -1,5 +1,6 @@
 ---
-imageUrl: "https://upload.wikimedia.org/wikipedia/en/e/e9/Prisoners_of_the_Ghostland.jpg"
+imageUrl: 'https://upload.wikimedia.org/wikipedia/en/e/e9/Prisoners_of_the_Ghostland.jpg'
+releaseYear: 2021
 ---
 ### **Title: Ghostland Files with Prisoners of the Ghostland and File API**
 

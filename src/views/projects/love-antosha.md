@@ -1,5 +1,6 @@
 ---
-imageUrl: "https://upload.wikimedia.org/wikipedia/en/6/63/Love%2C_Antosha_poster.png"
+imageUrl: 'https://upload.wikimedia.org/wikipedia/en/6/63/Love%2C_Antosha_poster.png'
+releaseYear: 2019
 ---
 ### **Title: Loving Memories with Love, Antosha and Console API**
 

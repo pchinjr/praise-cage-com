@@ -1,5 +1,6 @@
 ---
-imageUrl: "https://upload.wikimedia.org/wikipedia/en/b/bd/Rumble_Fish.jpg"
+imageUrl: 'https://upload.wikimedia.org/wikipedia/en/b/bd/Rumble_Fish.jpg'
+releaseYear: 1983
 ---
 
 ### Title: **"Highlighting Rumble Fish: Interactive Style Narratives"**

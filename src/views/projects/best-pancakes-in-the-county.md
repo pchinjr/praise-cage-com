@@ -1,5 +1,7 @@
 ---
-imageUrl: "https://m.media-amazon.com/images/M/MV5BODc1MThkNDctOTVkOS00ZGNlLThmYzgtMmMzZTg4MDcyYzgxXkEyXkFqcGc@._V1_.jpg"
+imageUrl: >-
+  https://m.media-amazon.com/images/M/MV5BODc1MThkNDctOTVkOS00ZGNlLThmYzgtMmMzZTg4MDcyYzgxXkEyXkFqcGc@._V1_.jpg
+releaseYear: 2024
 ---
 ### **Title: Pancake Pop-Up Shareboard**
 

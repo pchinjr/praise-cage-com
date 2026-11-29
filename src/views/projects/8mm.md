@@ -1,5 +1,7 @@
 ---
-imageUrl: "https://m.media-amazon.com/images/M/MV5BNmEzZjIzYzQtOGI0MS00NmQ5LWFmYjktYTEwNTUxNDhmY2IzXkEyXkFqcGc%40._V1_.jpg"
+imageUrl: >-
+  https://m.media-amazon.com/images/M/MV5BNmEzZjIzYzQtOGI0MS00NmQ5LWFmYjktYTEwNTUxNDhmY2IzXkEyXkFqcGc%40._V1_.jpg
+releaseYear: 1999
 ---
 
 ### Title: **"Shadow Trace: Digital Footprint Analyzer"**

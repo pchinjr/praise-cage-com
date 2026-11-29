@@ -1,5 +1,6 @@
 ---
-imageUrl: "https://upload.wikimedia.org/wikipedia/en/0/06/Rage2014film.jpg"
+imageUrl: 'https://upload.wikimedia.org/wikipedia/en/0/06/Rage2014film.jpg'
+releaseYear: 2014
 ---
 ### **Title: Furious Popovers with Rage and Popover API**
 

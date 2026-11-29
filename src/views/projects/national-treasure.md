@@ -1,5 +1,6 @@
 ---
-imageUrl: "https://upload.wikimedia.org/wikipedia/en/1/12/Movie_national_treasure.JPG"
+imageUrl: 'https://upload.wikimedia.org/wikipedia/en/1/12/Movie_national_treasure.JPG'
+releaseYear: 2004
 ---
 ### Title: "National Treasure: Animated Clues with Web Animations API"
 

@@ -1,5 +1,6 @@
 ---
-imageUrl: "https://upload.wikimedia.org/wikipedia/en/0/0b/Cotton_club.jpg"
+imageUrl: 'https://upload.wikimedia.org/wikipedia/en/0/0b/Cotton_club.jpg'
+releaseYear: 1984
 ---
 
 ### Title: **"Jazz Push: Live Updates from The Cotton Club"**

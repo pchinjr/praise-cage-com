@@ -1,5 +1,6 @@
 ---
-imageUrl: "https://upload.wikimedia.org/wikipedia/en/8/8d/Deadfall-movie.jpg"
+imageUrl: 'https://upload.wikimedia.org/wikipedia/en/8/8d/Deadfall-movie.jpg'
+releaseYear: 1993
 ---
 ### Title: **"Synth Heist: Musical Codes"**
 

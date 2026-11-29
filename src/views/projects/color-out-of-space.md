@@ -1,5 +1,7 @@
 ---
-imageUrl: "https://upload.wikimedia.org/wikipedia/en/4/4f/Color_Out_of_Space_%282019%29_poster.jpg"
+imageUrl: >-
+  https://upload.wikimedia.org/wikipedia/en/4/4f/Color_Out_of_Space_%282019%29_poster.jpg
+releaseYear: 2019
 ---
 ### **Title: Cosmic Transformations with Color Out of Space and Resize Observer API**
 

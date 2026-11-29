@@ -1,5 +1,6 @@
 ---
-imageUrl: "https://upload.wikimedia.org/wikipedia/en/d/d4/Peggy_Sue_Got_Married.jpg"
+imageUrl: 'https://upload.wikimedia.org/wikipedia/en/d/d4/Peggy_Sue_Got_Married.jpg'
+releaseYear: 1986
 ---
 ### Title: **"Nostalgic Notifications: Peggy Sue's Time Alerts"**
 

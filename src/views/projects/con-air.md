@@ -1,5 +1,6 @@
 ---
-imageUrl: "https://upload.wikimedia.org/wikipedia/en/1/1d/Conairinternational.jpg"
+imageUrl: 'https://upload.wikimedia.org/wikipedia/en/1/1d/Conairinternational.jpg'
+releaseYear: 2010
 ---
 ### Title: **"Flight Load: Adaptive Content Delivery"**
 

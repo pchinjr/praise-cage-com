@@ -1,5 +1,6 @@
 ---
-imageUrl: "https://upload.wikimedia.org/wikipedia/en/d/da/Army_of_One.jpeg"
+imageUrl: 'https://upload.wikimedia.org/wikipedia/en/d/da/Army_of_One.jpeg'
+releaseYear: 2016
 ---
 ### **Title: Mission Impossible with Army of One and Web Components**
 

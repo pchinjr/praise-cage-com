@@ -1,5 +1,7 @@
 ---
-imageUrl: "https://m.media-amazon.com/images/M/MV5BZjZmOWU3MzEtZGMzNS00ZDdkLWIxNmEtNDgxMzk2YmJkMGJkXkEyXkFqcGc@._V1_.jpg"
+imageUrl: >-
+  https://m.media-amazon.com/images/M/MV5BZjZmOWU3MzEtZGMzNS00ZDdkLWIxNmEtNDgxMzk2YmJkMGJkXkEyXkFqcGc@._V1_.jpg
+releaseYear: 1992
 ---
 Certainly! Let's develop a fresh project concept that combines themes from "Honeymoon in Vegas" with a new standard Web API. Given the nature of the film, which involves high-stakes poker games and chaotic wedding plans, we can create an application that captures both the gambling and romantic elements of the storyline.
 

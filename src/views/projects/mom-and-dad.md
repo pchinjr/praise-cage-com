@@ -1,5 +1,6 @@
 ---
-imageUrl: "https://upload.wikimedia.org/wikipedia/en/1/18/Mom_and_Dad_%282017_film%29.png"
+imageUrl: 'https://upload.wikimedia.org/wikipedia/en/1/18/Mom_and_Dad_%282017_film%29.png'
+releaseYear: 2017
 ---
 
 ### **Title: Family Frenzy with Mom and Dad and IndexedDB**

@@ -1,5 +1,6 @@
 ---
-imageUrl: "https://upload.wikimedia.org/wikipedia/en/c/ca/TTG_Movie_Poster_5.jpg"
+imageUrl: 'https://upload.wikimedia.org/wikipedia/en/c/ca/TTG_Movie_Poster_5.jpg'
+releaseYear: 2018
 ---
 ### **Title: Heroic Transactions with Teen Titans Go! To the Movies and Payment Request API**
 

@@ -1,5 +1,6 @@
 ---
-imageUrl: "https://upload.wikimedia.org/wikipedia/en/0/08/Knowingposter08.jpg"
+imageUrl: 'https://upload.wikimedia.org/wikipedia/en/0/08/Knowingposter08.jpg'
+releaseYear: 2009
 ---
 ### Title: "Knowing the Console: Uncovering Data with the Console API"
 

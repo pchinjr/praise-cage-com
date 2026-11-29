@@ -1,5 +1,7 @@
 ---
-imageUrl: "https://m.media-amazon.com/images/M/MV5BZjA2YzQ2MWEtYTc5NC00NzYyLTliMTMtMjcxMjVlM2RmMzhhXkEyXkFqcGc@._V1_.jpg"
+imageUrl: >-
+  https://m.media-amazon.com/images/M/MV5BZjA2YzQ2MWEtYTc5NC00NzYyLTliMTMtMjcxMjVlM2RmMzhhXkEyXkFqcGc@._V1_.jpg
+releaseYear: 2025
 ---
 ### **Title: Family Ledger Clipboard**
 

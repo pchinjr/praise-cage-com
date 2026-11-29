@@ -1,5 +1,6 @@
 ---
-imageUrl: "https://upload.wikimedia.org/wikipedia/en/3/3c/Joe_%282013_film%29_poster.jpg"
+imageUrl: 'https://upload.wikimedia.org/wikipedia/en/3/3c/Joe_%282013_film%29_poster.jpg'
+releaseYear: 2013
 ---
 ### **Title: Geometric Justice with Joe and Geometry Interfaces**
 

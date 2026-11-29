@@ -1,5 +1,6 @@
 ---
-imageUrl: "https://upload.wikimedia.org/wikipedia/en/6/63/The_Croods.png"
+imageUrl: 'https://upload.wikimedia.org/wikipedia/en/6/63/The_Croods.png'
+releaseYear: 2013
 ---
 ### **Title: Prehistoric Play with The Croods and HTML Drag and Drop API**
 

@@ -1,5 +1,6 @@
 ---
-imageUrl: "https://upload.wikimedia.org/wikipedia/en/3/37/Grand_Isle_2019_film_poster.jpg"
+imageUrl: 'https://upload.wikimedia.org/wikipedia/en/3/37/Grand_Isle_2019_film_poster.jpg'
+releaseYear: 2019
 ---
 ### **Title: Dark Highlights with Grand Isle and CSS Custom Highlight API**
 

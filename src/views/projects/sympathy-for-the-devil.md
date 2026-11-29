@@ -1,5 +1,7 @@
 ---
-imageUrl: "https://upload.wikimedia.org/wikipedia/en/4/47/Sympathy_for_the_Devil_poster.png"
+imageUrl: >-
+  https://upload.wikimedia.org/wikipedia/en/4/47/Sympathy_for_the_Devil_poster.png
+releaseYear: 2023
 ---
 
 ### **Title: Sharing Secrets with Sympathy for the Devil and Web Share API**

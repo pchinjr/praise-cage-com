@@ -1,5 +1,6 @@
 ---
-imageUrl: "https://upload.wikimedia.org/wikipedia/en/9/91/The_Croods_-_A_New_Age.png"
+imageUrl: 'https://upload.wikimedia.org/wikipedia/en/9/91/The_Croods_-_A_New_Age.png'
+releaseYear: 2020
 ---
 ### **Title: Prehistoric Selections with The Croods: A New Age and Selection API**
 

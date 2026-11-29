@@ -1,5 +1,6 @@
 ---
-imageUrl: "https://upload.wikimedia.org/wikipedia/en/7/7d/Chermoonstruck.jpg"
+imageUrl: 'https://upload.wikimedia.org/wikipedia/en/7/7d/Chermoonstruck.jpg'
+releaseYear: 1987
 ---
 ### Title: **"Moonstruck Messages: Love Notes through Channels"**
 

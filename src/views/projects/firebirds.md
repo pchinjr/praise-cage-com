@@ -1,5 +1,6 @@
 ---
-imageUrl: "https://upload.wikimedia.org/wikipedia/en/5/54/Firebirdsposter.jpg"
+imageUrl: 'https://upload.wikimedia.org/wikipedia/en/5/54/Firebirdsposter.jpg'
+releaseYear: 1990
 ---
 ### Title: **"Combat Charge: Tactical Energy Management"**
 

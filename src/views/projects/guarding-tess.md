@@ -1,5 +1,7 @@
 ---
-imageUrl: "https://m.media-amazon.com/images/M/MV5BMjNkYTQyNTItYzFkMi00MzhjLWEwZjQtZmZkM2JhMWQ1NjEyXkEyXkFqcGc@._V1_.jpg"
+imageUrl: >-
+  https://m.media-amazon.com/images/M/MV5BMjNkYTQyNTItYzFkMi00MzhjLWEwZjQtZmZkM2JhMWQ1NjEyXkEyXkFqcGc@._V1_.jpg
+releaseYear: 1994
 ---
 ### Title: **"Secrets Shared: Secure Messaging for VIPs"**
 

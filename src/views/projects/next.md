@@ -1,5 +1,6 @@
 ---
-imageUrl: "https://upload.wikimedia.org/wikipedia/en/2/2e/Next_poster.jpg"
+imageUrl: 'https://upload.wikimedia.org/wikipedia/en/2/2e/Next_poster.jpg'
+releaseYear: 2007
 ---
 ### Title: "Future Vision: Screen Capture Insights with 'Next'"
 
