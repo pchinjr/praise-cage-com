@@ -109,6 +109,9 @@ export async function handler(req) {
     },
     body: layout({
       links,
+      heroImageUrl: process.env.ARC_STORAGE_PUBLIC_PRAISE_CAGE_COM_ASSETS
+        ? `https://${process.env.ARC_STORAGE_PUBLIC_PRAISE_CAGE_COM_ASSETS}.s3.${process.env.AWS_REGION || "us-east-1"}.amazonaws.com/cage-hero-portrait.png`
+        : "/_static/assets/cage-hero-portrait.png",
     }),
   };
 }
