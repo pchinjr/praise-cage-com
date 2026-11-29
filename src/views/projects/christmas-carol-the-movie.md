@@ -1,6 +1,5 @@
 ---
-imageUrl: >-
-  https://upload.wikimedia.org/wikipedia/en/thumb/c/c2/Christmas_Carol_%282001%29_poster.jpg/220px-Christmas_Carol_%282001%29_poster.jpg
+imageUrl: "https://m.media-amazon.com/images/M/MV5BMTgzMDMyNDA0Nl5BMl5BanBnXkFtZTcwMzY0NjEzNA@@._V1_.jpg"
 ---
 ### Project Title: **"Spirit Popovers: Interactive Christmas Carol"**
 

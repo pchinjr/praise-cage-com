@@ -1,5 +1,5 @@
 ---
-imageUrl: "https://via.placeholder.com/300x450?text=The%20Prince"
+imageUrl: "https://m.media-amazon.com/images/M/MV5BODU0YzIwMWItYmI3Ni00NWMyLTg2NTItODBkZDBkNDZkNDljXkEyXkFqcGc@._V1_.jpg"
 ---
 ### **Title: Hostage Intel Scanner**
 

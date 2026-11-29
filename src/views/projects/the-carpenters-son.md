@@ -1,5 +1,5 @@
 ---
-imageUrl: "https://via.placeholder.com/300x450?text=The%20Carpenter%27s%20Son"
+imageUrl: "https://m.media-amazon.com/images/M/MV5BZGI4NGY0Y2UtNzRhOC00YTk4LTkzNTctODhkOTRjOTI5ZGI2XkEyXkFqcGc@._V1_.jpg"
 ---
 ### **Title: Heritage Blueprint Components**
 

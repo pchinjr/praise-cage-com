@@ -1,6 +1,5 @@
 ---
-imageUrl: >-
-  https://upload.wikimedia.org/wikipedia/en/thumb/5/54/Firebirdsposter.jpg/220px-Firebirdsposter.jpg
+imageUrl: "https://upload.wikimedia.org/wikipedia/en/5/54/Firebirdsposter.jpg"
 ---
 ### Project Title: **"Combat Charge: Tactical Energy Management"**
 

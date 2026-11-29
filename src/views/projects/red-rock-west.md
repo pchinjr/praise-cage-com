@@ -1,6 +1,5 @@
 ---
-imageUrl: >-
-  https://upload.wikimedia.org/wikipedia/en/thumb/9/9e/Redrockmovieposter.jpg/220px-Redrockmovieposter.jpg
+imageUrl: "https://m.media-amazon.com/images/M/MV5BYjY2MzA5NWEtZmM5ZS00ZGYwLTg2NjItOWQyYTk5YTI4ZWM3XkEyXkFqcGc@._V1_.jpg"
 ---
 ### Project Title: **"Twisted Trails: Navigate Your Plot"**
 

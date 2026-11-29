@@ -1,5 +1,5 @@
 ---
-imageUrl: "https://upload.wikimedia.org/wikipedia/en/e/e0/Willys_wonderland"
+imageUrl: "https://img.aullidos.com/imagenes/caratulas/willys-wonderland.jpg"
 ---
 ### **Title: Animatronic Battle Logs with Willy's Wonderland and Console API**
 

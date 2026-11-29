@@ -1,6 +1,5 @@
 ---
-imageUrl: >-
-  https://upload.wikimedia.org/wikipedia/en/thumb/1/1d/Conairinternational.jpg/220px-Conairinternational.jpg
+imageUrl: "https://upload.wikimedia.org/wikipedia/en/1/1d/Conairinternational.jpg"
 ---
 ### Project Title: **"Flight Load: Adaptive Content Delivery"**
 

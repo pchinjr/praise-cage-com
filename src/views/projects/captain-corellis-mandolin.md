@@ -1,6 +1,5 @@
 ---
-imageUrl: >-
-  https://upload.wikimedia.org/wikipedia/en/thumb/f/f1/Mandolinfilm1.jpg/220px-Mandolinfilm1.jpg
+imageUrl: "https://image.tmdb.org/t/p/w500/h66HtgcL1fNa4LePZPHr7gh2JWX.jpg"
 ---
 ### Project Title: **"Melodies of War: Interactive Mandolin Composer"**
 

@@ -1,6 +1,5 @@
 ---
-imageUrl: >-
-  https://upload.wikimedia.org/wikipedia/en/thumb/6/67/Amos_and_andrew.jpg/220px-Amos_and_andrew.jpg
+imageUrl: "https://m.media-amazon.com/images/M/MV5BNWE3ODk2YmEtNDhiMC00OTE0LWIyNzctYjkxZDllNjY1NzIyXkEyXkFqcGc@._V1_.jpg"
 ---
 ### Project Title: **"Misunderstood Movements: A Sensor-Driven Story"**
 

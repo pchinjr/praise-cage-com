@@ -1,15 +1,15 @@
 
 # Praise Cage
 
-**Praise Cage** is a unique web application that transforms Nicolas Cage's entire filmography into creative programming challenges and coding projects. Built with the Architect Framework and deployed on AWS, this site serves as both a tribute to the legendary actor and an innovative approach to programming education.
+**Praise Cage** is a unique web application that transforms Nicolas Cage's filmography and television work into creative programming challenges and coding projects. Built with the Architect Framework and deployed on AWS, this site serves as both a tribute to the legendary actor and an innovative approach to programming education.
 
 ## What Makes This Special
 
-Each of Nicolas Cage's films becomes a themed coding project that cleverly ties programming concepts to movie plots. From "The Rock" becoming an "Alcatraz Escape: Tactical Training Simulator" to "Con Air" inspiring aircraft control systems, every project makes learning code more engaging through cinematic storytelling.
+Each Nicolas Cage film or television project becomes a themed coding challenge that cleverly ties programming concepts to its story. From "The Rock" becoming an "Alcatraz Escape: Tactical Training Simulator" to "Con Air" inspiring aircraft control systems, every project makes learning code more engaging through cinematic storytelling.
 
 ## Current Status
 
-- **100 Nicolas Cage movie projects** currently implemented
+- **Movie and TV projects** currently implemented
 - Dynamic markdown-to-HTML conversion with movie poster integration
 - Responsive, modern UI with clean project navigation
 - Serverless architecture for scalable deployment
@@ -21,17 +21,14 @@ Each of Nicolas Cage's films becomes a themed coding project that cleverly ties 
 - **src/views/projects/**: 100+ markdown files, each representing a Cage film project
 - **node_modules/**: Project dependencies including Arcdown for markdown processing
 
-## Missing Films to Add
+## Current and Upcoming Projects
 
-The following Nicolas Cage films are not yet included in the project and need to be added:
+The collection includes current and upcoming IMDb-listed projects, including:
 
-### Recent Releases (2024-2025)
-- **Longlegs** (2024) - Horror thriller where Cage plays a serial killer
-- **The Carpenter's Son** (2024) - Drama film
-
-### Potential Additions
-- **National Treasure: Edge of History** (2024) - Disney+ series with Cage involvement
-- Any upcoming releases or recently discovered films from his extensive catalog
+- **Parish** - Upcoming project
+- **Untitled Longlegs Project** - Upcoming project
+- **True Detective** - TV series
+- **Spider-Noir** - TV series
 
 *Note: This list will be updated as new Nicolas Cage films are released or discovered.*
 
@@ -82,7 +79,7 @@ npx arc deploy
 
 ## Contributing
 
-To add a new Nicolas Cage movie project:
+To add a new Nicolas Cage movie or TV project:
 
 1. Create a new markdown file in `src/views/projects/` with the movie title as filename (kebab-case)
 2. Include frontmatter with `imageUrl` for the movie poster

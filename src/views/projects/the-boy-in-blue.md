@@ -1,6 +1,5 @@
 ---
-imageUrl: >-
-  https://upload.wikimedia.org/wikipedia/en/thumb/5/5d/Theboyinblue.jpg/220px-Theboyinblue.jpg
+imageUrl: "https://m.media-amazon.com/images/M/MV5BODliOTZmNTYtODk2OC00ZjQ0LTljZGEtNTViZjJkNjhlNmMzXkEyXkFqcGc@._V1_.jpg"
 ---
 ### Project Title: **Rowing Towards Glory: Wakeful Waters**
 

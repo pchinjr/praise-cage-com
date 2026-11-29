@@ -1,6 +1,5 @@
 ---
-imageUrl: >-
-  https://upload.wikimedia.org/wikipedia/en/thumb/3/39/Tempo_di_Uccidere.jpg/220px-Tempo_di_Uccidere.jpg
+imageUrl: "https://m.media-amazon.com/images/M/MV5BZTk5Njg4NzYtOTg5MC00NTU5LTlmMDctOGIyNjc3YmQ1YWNiXkEyXkFqcGc@._V1_.jpg"
 ---
 ### Project Title: **"Measured Moments: Time to Resize"**
 

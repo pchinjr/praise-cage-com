@@ -1,6 +1,5 @@
 ---
-imageUrl: >-
-  https://upload.wikimedia.org/wikipedia/en/thumb/5/58/Guarding_Tess_1994.jpg/220px-Guarding_Tess_1994.jpg
+imageUrl: "https://m.media-amazon.com/images/M/MV5BMjNkYTQyNTItYzFkMi00MzhjLWEwZjQtZmZkM2JhMWQ1NjEyXkEyXkFqcGc@._V1_.jpg"
 ---
 ### Project Title: **"Secrets Shared: Secure Messaging for VIPs"**
 

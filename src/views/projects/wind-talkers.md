@@ -1,6 +1,5 @@
 ---
-imageUrl: >-
-  https://upload.wikimedia.org/wikipedia/en/thumb/5/54/Windtalkers_movie.jpg/220px-Windtalkers_movie.jpg
+imageUrl: "https://www.moviemeter.com/images/cover/0/953.jpg?cb=1366924846"
 ---
 ### Project Title: **"CodeGuard: Cryptic Counter Tracker"**
 

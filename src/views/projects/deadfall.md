@@ -1,6 +1,5 @@
 ---
-imageUrl: >-
-  https://upload.wikimedia.org/wikipedia/en/thumb/8/8d/Deadfall-movie.jpg/220px-Deadfall-movie.jpg
+imageUrl: "https://upload.wikimedia.org/wikipedia/en/8/8d/Deadfall-movie.jpg"
 ---
 ### Project Title: **"Synth Heist: Musical Codes"**
 

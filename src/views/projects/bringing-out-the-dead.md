@@ -1,6 +1,5 @@
 ---
-imageUrl: >-
-  https://upload.wikimedia.org/wikipedia/en/thumb/f/f7/Bringing_out_the_dead.jpg/220px-Bringing_out_the_dead.jpg
+imageUrl: "https://m.media-amazon.com/images/M/MV5BNGVjYjU5YzItYTVmMS00ZTUwLTkzMDgtYzI5MGI2MmFkZmQ0XkEyXkFqcGc@._V1_.jpg"
 ---
 Absolutely, let's refine the project to focus on the functionalities we can achieve with just the standard Geolocation API and avoid needing any third-party API keys. We'll develop a comprehensive and self-contained solution suitable for training or demonstration purposes.
 

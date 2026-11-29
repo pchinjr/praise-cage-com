@@ -1,5 +1,5 @@
 ---
-imageUrl: "https://via.placeholder.com/300x450?text=Industrial%20Symphony"
+imageUrl: "https://m.media-amazon.com/images/M/MV5BM2UzNTBjMzQtYmE0MC00YmVjLWE5OWQtMzc0NDY2NGZlYjMzXkEyXkFqcGc@._V1_.jpg"
 ---
 ### **Title: Surreal Soundstage Sequencer**
 

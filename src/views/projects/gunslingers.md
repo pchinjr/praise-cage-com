@@ -1,5 +1,5 @@
 ---
-imageUrl: "https://via.placeholder.com/300x450?text=Gunslingers"
+imageUrl: "https://m.media-amazon.com/images/M/MV5BZGI2NzY0ZTktODZkOC00Yjg1LTkxNTEtYjIzYTUxMzNkZmFkXkEyXkFqcGc@._V1_.jpg"
 ---
 ### **Title: Duelist Reflex Trainer**
 

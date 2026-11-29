@@ -1,5 +1,5 @@
 ---
-imageUrl:"https://upload.wikimedia.org/wikipedia/en/c/c7/Trespass2011poster.jpg"
+imageUrl: "https://upload.wikimedia.org/wikipedia/en/c/c7/Trespass2011poster.jpg"
 ---
 ### Project Title: "Trespass: Interactive Security with Visual Viewport API"
 

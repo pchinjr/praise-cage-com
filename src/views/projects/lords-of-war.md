@@ -1,5 +1,5 @@
 ---
-imageUrl: "https://via.placeholder.com/300x450?text=Lords%20of%20War"
+imageUrl: "https://upload.wikimedia.org/wikipedia/en/9/92/Lordofwar.jpg"
 ---
 ### **Title: Arms Route Risk Monitor**
 

@@ -1,6 +1,5 @@
 ---
-imageUrl: >-
-  https://upload.wikimedia.org/wikipedia/en/thumb/d/d0/Vampires_kiss.jpg/220px-Vampires_kiss.jpg
+imageUrl: "https://image.tmdb.org/t/p/original/fuiLIXVvqLhfMpwL8y2Q220uoBN.jpg"
 ---
 ### Project Title: **"Nightly Narratives: A Vampire's Stream"**
 **Level:** Intermediate (Secure context required: https:// or http://localhost)

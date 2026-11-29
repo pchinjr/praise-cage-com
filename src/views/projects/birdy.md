@@ -1,6 +1,5 @@
 ---
-imageUrl: >-
-  https://upload.wikimedia.org/wikipedia/en/thumb/a/a4/Birdy_ver1.jpg/220px-Birdy_ver1.jpg
+imageUrl: "https://media.senscritique.com/media/000019240695/0/birdy.jpg"
 ---
 ### Project Title: **"Birdy's Flight Paths: A Geolocation Journey"**
 

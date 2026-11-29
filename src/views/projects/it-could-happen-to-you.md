@@ -1,6 +1,5 @@
 ---
-imageUrl: >-
-  https://upload.wikimedia.org/wikipedia/en/thumb/9/99/It_could_happen_to_you_ver2.jpg/220px-It_could_happen_to_you_ver2.jpg
+imageUrl: "https://m.media-amazon.com/images/M/MV5BZDAxZTM1MGMtZmE1ZC00ZjliLTgwNzYtMThmY2E5NmUxZTA2XkEyXkFqcGc@._V1_.jpg"
 ---
 ### Project Title: **"Lucky Break: A Charitable Web Component"**
 

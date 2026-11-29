@@ -128,12 +128,49 @@ export default function HTML(props = {}) {
             line-height: 1.75;
             box-shadow: 0 15px 45px rgba(0, 0, 0, 0.35);
           }
+          .project-body h1,
           .project-body h2,
           .project-body h3,
-          .project-body h4 {
+          .project-body h4,
+          .project-body h5,
+          .project-body h6 {
             margin-top: 2rem;
             margin-bottom: 1rem;
             color: #ffe7d1;
+            line-height: 1.25;
+          }
+          .project-body > h1:first-child,
+          .project-body > h2:first-child,
+          .project-body > h3:first-child,
+          .project-body > h4:first-child {
+            margin-top: 0;
+            font-size: clamp(1.45rem, 3vw, 2rem);
+          }
+          .project-body h4,
+          .project-body h5,
+          .project-body h6 {
+            font-size: 1.1rem;
+          }
+          .project-body strong {
+            color: var(--text);
+          }
+          .project-body img {
+            display: block;
+            max-width: 100%;
+            height: auto;
+            border-radius: 0.75rem;
+          }
+          .project-body blockquote {
+            margin: 1.25rem 0;
+            padding: 0.75rem 1rem;
+            border-left: 3px solid var(--accent);
+            background: rgba(255,255,255,0.04);
+            color: var(--muted);
+          }
+          .project-body hr {
+            border: 0;
+            border-top: 1px solid rgba(255,255,255,0.12);
+            margin: 2rem 0;
           }
           .project-body p {
             color: var(--muted);
@@ -192,7 +229,7 @@ export default function HTML(props = {}) {
                 ${poster}
               </div>
               <div class="copy">
-                <p class="eyebrow">Project walkthrough</p>
+            <p class="eyebrow">Movie &amp; TV project walkthrough</p>
                 <h1>${title}</h1>
                 <p>Explore the concept, hints, and starter code for this Nic Cage inspired build.</p>
               </div>

@@ -1,5 +1,5 @@
 ---
-imageUrl: "https://via.placeholder.com/300x450?text=Zandalee"
+imageUrl: "https://m.media-amazon.com/images/M/MV5BYzNjZDU3OGMtZmYxNy00MGE3LTkyMTgtZDFkYWJlZGU3MjllXkEyXkFqcGc@._V1_.jpg"
 ---
 ### **Title: Chromatic Canvas Confessions**
 

@@ -207,7 +207,7 @@ export default function Layout({ links }) {
       <header class="hero">
         <div class="copy">
           <h1>Praise Cage</h1>
-          <p>Swipe through Nic Cage’s filmography, unlock wild coding prompts inspired by each movie, and jump straight into the project walkthroughs.</p>
+          <p>Browse Nic Cage’s movies and TV projects, unlock wild coding prompts inspired by each story, and jump straight into the walkthroughs.</p>
         </div>
         <div class="hero-actions">
           <input type="search" id="movieSearch" placeholder="Search projects or films…" aria-label="Search projects">

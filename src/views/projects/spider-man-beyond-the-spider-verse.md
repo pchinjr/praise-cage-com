@@ -1,5 +1,5 @@
 ---
-imageUrl: "https://via.placeholder.com/300x450?text=Spider-Man%20Beyond%20the%20Spider-Verse"
+imageUrl: "https://m.media-amazon.com/images/M/MV5BYjkwOWViYzYtMDQzNi00N2U0LWIxYTktNWE2ZDYyM2FhN2M5XkEyXkFqcGc@._V1_.jpg"
 ---
 ### **Title: Multiverse Thread Mapper**
 

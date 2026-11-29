@@ -1,6 +1,5 @@
 ---
-imageUrl: >-
-  https://upload.wikimedia.org/wikipedia/en/thumb/a/a6/Trapped_in_paradise_poster.jpg/220px-Trapped_in_paradise_poster.jpg
+imageUrl: "https://m.media-amazon.com/images/M/MV5BNTQ2ODEzNDktOTdhMy00NTdhLTljYmUtNTM0MmIzNWRhZGZjXkEyXkFqcGc@._V1_.jpg"
 ---
 ### Project Title: **"Holiday Hideaway: Stealthy Shopping Guide"**
 

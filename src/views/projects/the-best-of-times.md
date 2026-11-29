@@ -1,5 +1,5 @@
 ---
-imageUrl: "https://via.placeholder.com/300x450?text=The%20Best%20of%20Times"
+imageUrl: "https://m.media-amazon.com/images/M/MV5BNDE4MzljNmYtY2M0Mi00YzMyLTgyMjAtYTA5ZmUyN2IwYWQzXkEyXkFqcGc@._V1_.jpg"
 ---
 ### **Title: Comeback Coach: Playbook Planner**
 

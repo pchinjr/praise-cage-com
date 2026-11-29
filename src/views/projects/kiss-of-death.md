@@ -1,6 +1,5 @@
 ---
-imageUrl: >-
-  https://upload.wikimedia.org/wikipedia/en/thumb/f/f2/Kiss_of_death_ver2.jpg/220px-Kiss_of_death_ver2.jpg
+imageUrl: "https://m.media-amazon.com/images/M/MV5BNWYxNGZjMDgtOWRjMC00NTYwLWIwZjAtNjJlYmQ3MmZmOWQzXkEyXkFqcGc@._V1_.jpg"
 ---
 ### Project Title: **"Criminal Clues: Interactive Crime Scene"**
 
