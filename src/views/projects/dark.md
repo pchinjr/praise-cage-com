@@ -2,6 +2,7 @@
 imageUrl: >-
   https://m.media-amazon.com/images/M/MV5BMTUzNjQ2MTY5NV5BMl5BanBnXkFtZTgwOTAzNTQxNDM@._V1_.jpg
 releaseYear: 2017
+api: Intersection Observer API
 ---
 ### **Title: Shadow Corridor Monitor**
 

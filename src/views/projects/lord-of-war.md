@@ -1,6 +1,7 @@
 ---
 imageUrl: 'https://upload.wikimedia.org/wikipedia/en/9/92/Lordofwar.jpg'
 releaseYear: 2005
+api: Network Information API
 ---
 ### Title: "Lord of War: Global Network Insights with Network Information API"
 

@@ -2,6 +2,7 @@
 imageUrl: >-
   https://m.media-amazon.com/images/M/MV5BMmNjNTZiNTEtMWQ1NC00YmQ4LWFhYjktMzZhOGM2MDhmMTAxXkEyXkFqcGc@._V1_.jpg
 releaseYear: 2024
+api: Remote Playback API
 ---
 ### **Title: Remote Surfing with The Surfer and Remote Playback API**
 

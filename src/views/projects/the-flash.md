@@ -1,6 +1,7 @@
 ---
 imageUrl: 'https://upload.wikimedia.org/wikipedia/en/e/ed/The_Flash_%28film%29_poster.jpg'
 releaseYear: 2023
+api: Performance API
 ---
 ### **Title: Speed Force Metrics with The Flash and Performance API**
 

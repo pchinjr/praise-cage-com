@@ -2,6 +2,7 @@
 imageUrl: >-
   https://m.media-amazon.com/images/M/MV5BYjU3NjEwNTItMzc1Mi00Y2QyLTljNDItOTQ4YjU4NjZjN2EyXkEyXkFqcGc@._V1_.jpg
 releaseYear: 2027
+api: Web Workers API
 ---
 ### **Title: Spider-Noir Web of Signals**
 

@@ -2,6 +2,7 @@
 imageUrl: >-
   https://upload.wikimedia.org/wikipedia/en/4/47/Sympathy_for_the_Devil_poster.png
 releaseYear: 2023
+api: Web Share API
 ---
 
 ### **Title: Sharing Secrets with Sympathy for the Devil and Web Share API**

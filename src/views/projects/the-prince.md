@@ -2,6 +2,7 @@
 imageUrl: >-
   https://m.media-amazon.com/images/M/MV5BODU0YzIwMWItYmI3Ni00NWMyLTg2NTItODBkZDBkNDZkNDljXkEyXkFqcGc@._V1_.jpg
 releaseYear: 2025
+api: Fetch API
 ---
 ### **Title: Hostage Intel Scanner**
 

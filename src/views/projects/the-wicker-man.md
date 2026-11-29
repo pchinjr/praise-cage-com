@@ -1,6 +1,7 @@
 ---
 imageUrl: 'https://upload.wikimedia.org/wikipedia/en/f/fa/Wicker-man-poster.jpg'
 releaseYear: 2006
+api: Service Workers API
 ---
 ### Title: "The Wicker Worker: A Service Workers API Mystery"
 **Level:** Intermediate (Secure context required: https:// or http://localhost)

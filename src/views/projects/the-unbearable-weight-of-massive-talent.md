@@ -2,6 +2,7 @@
 imageUrl: >-
   https://upload.wikimedia.org/wikipedia/en/8/87/The_Unbearable_Weight_of_Massive_Talent.jpg
 releaseYear: 2022
+api: Cookie Store API
 ---
 ### **Title: Talent Tracker with The Unbearable Weight of Massive Talent and Cookie Store API**
 

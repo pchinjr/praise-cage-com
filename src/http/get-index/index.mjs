@@ -38,7 +38,7 @@ export async function handler(req) {
     return clean.length > 140 ? `${clean.slice(0, 137).trim()}…` : clean;
   }
 
-  function buildCard({ title, fileName, imageUrl, synopsis, releaseYear, index }) {
+  function buildCard({ title, fileName, imageUrl, synopsis, releaseYear, api, number }) {
     const hasImage = Boolean(imageUrl);
     const posterContent = hasImage
       ? `<img src="${imageUrl}" alt="${title} poster" loading="lazy">`
@@ -52,9 +52,9 @@ export async function handler(req) {
             ${posterContent}
           </div>
           <div class="movie-meta">
-            <span class="marker ${index % 3 === 1 ? "square" : index % 3 === 2 ? "triangle" : ""}" aria-hidden="true"></span>
+            <span class="marker ${number % 3 === 1 ? "square" : number % 3 === 2 ? "triangle" : ""}" aria-hidden="true"></span>
             <h2 style="color:#121212">${title}</h2><span class="year" style="color:#121212">${releaseYear || "—"}</span>
-            <span class="number" style="color:#121212">No. ${String(index + 1).padStart(3, "0")}</span><span class="api" style="color:#121212">${index % 3 === 0 ? "Pointer Events" : index % 3 === 1 ? "Permissions API" : "Web Animations"}</span>
+            <span class="number" style="color:#121212">No. ${String(number).padStart(3, "0")}</span><span class="api" style="color:#121212">${api || "Not specified"}</span>
           </div>
         </a>
       </article>
@@ -80,13 +80,16 @@ export async function handler(req) {
               imageUrl: data.imageUrl,
               synopsis,
               releaseYear: data.releaseYear,
+              api: data.api,
             };
           })
       );
 
+      const timeline = [...projects].sort((a, b) => Number(a.releaseYear || 9999) - Number(b.releaseYear || 9999) || a.title.localeCompare(b.title));
+      const timelineNumbers = new Map(timeline.map((project, index) => [project.fileName, index + 1]));
       const sortedCards = projects
         .sort((a, b) => a.title.localeCompare(b.title))
-        .map((project, index) => buildCard({ ...project, index }));
+        .map((project) => buildCard({ ...project, number: timelineNumbers.get(project.fileName) }));
 
       return `<section class="movie-gallery" aria-label="Movie project list">${sortedCards.join("")}</section><script>(function(){const sort=document.querySelector('.sort'),grid=document.querySelector('.movie-gallery');if(!sort||!grid)return;let mode='year';sort.setAttribute('role','button');sort.setAttribute('tabindex','0');sort.setAttribute('aria-label','Toggle sort order');const update=()=>{const cards=[...grid.querySelectorAll('.movie-card')];cards.sort((a,b)=>mode==='alpha'?a.dataset.title.localeCompare(b.dataset.title,undefined,{numeric:true}):Number(b.dataset.year)-Number(a.dataset.year));cards.forEach(card=>grid.appendChild(card));sort.firstChild.textContent=mode==='alpha'?'SORT: A–Z ':'SORT: RELEASE YEAR ';};sort.addEventListener('click',()=>{mode=mode==='year'?'alpha':'year';update()});sort.addEventListener('keydown',event=>{if(event.key==='Enter'||event.key===' '){event.preventDefault();sort.click()}});update()})();</script>`;
     } catch (error) {

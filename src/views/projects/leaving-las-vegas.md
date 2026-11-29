@@ -2,6 +2,7 @@
 imageUrl: >-
   https://m.media-amazon.com/images/M/MV5BNDg3MDM5NTI0MF5BMl5BanBnXkFtZTcwNDY0NDk0NA@@._V1_.jpg
 releaseYear: 1995
+api: Storage Access API
 ---
 ### Title: **"Echoes of Vegas: Memory Box"**
 

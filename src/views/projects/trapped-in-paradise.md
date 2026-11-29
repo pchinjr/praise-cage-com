@@ -2,6 +2,7 @@
 imageUrl: >-
   https://m.media-amazon.com/images/M/MV5BNTQ2ODEzNDktOTdhMy00NTdhLTljYmUtNTM0MmIzNWRhZGZjXkEyXkFqcGc@._V1_.jpg
 releaseYear: 1994
+api: Page Visibility API
 ---
 ### Title: **"Holiday Hideaway: Stealthy Shopping Guide"**
 

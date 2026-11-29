@@ -1,6 +1,7 @@
 ---
 imageUrl: 'https://upload.wikimedia.org/wikipedia/en/7/7d/Chermoonstruck.jpg'
 releaseYear: 1987
+api: Channel Messaging API
 ---
 ### Title: **"Moonstruck Messages: Love Notes through Channels"**
 

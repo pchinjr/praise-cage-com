@@ -1,6 +1,7 @@
 ---
 imageUrl: 'https://upload.wikimedia.org/wikipedia/en/3/35/Arsenal_poster.jpg'
 releaseYear: 2017
+api: MediaStream Recording API
 ---
 ### **Title: Record of Revenge with Arsenal and MediaStream Recording API**
 **Level:** Intermediate (Secure context required: https:// or http://localhost)

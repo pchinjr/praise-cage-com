@@ -1,6 +1,7 @@
 ---
 imageUrl: 'https://upload.wikimedia.org/wikipedia/en/b/bd/The_Old_Way_poster.jpg'
 releaseYear: 2000
+api: Web Locks API
 ---
 ### **Title: Old West Synchronization with The Old Way and Web Locks API**
 

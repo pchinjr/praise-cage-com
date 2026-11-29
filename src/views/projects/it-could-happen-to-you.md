@@ -2,6 +2,7 @@
 imageUrl: >-
   https://m.media-amazon.com/images/M/MV5BZDAxZTM1MGMtZmE1ZC00ZjliLTgwNzYtMThmY2E5NmUxZTA2XkEyXkFqcGc@._V1_.jpg
 releaseYear: 1994
+api: Web Components API
 ---
 ### Title: **"Lucky Break: A Charitable Web Component"**
 

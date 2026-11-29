@@ -1,6 +1,7 @@
 ---
 imageUrl: 'https://upload.wikimedia.org/wikipedia/en/7/7e/Primal-DVD-Cover.jpg'
 releaseYear: 2019
+api: Web Storage API
 ---
 ### **Title: Primal Notes with Primal and Web Storage API**
 

@@ -2,6 +2,7 @@
 imageUrl: >-
   https://m.media-amazon.com/images/M/MV5BZGI4NGY0Y2UtNzRhOC00YTk4LTkzNTctODhkOTRjOTI5ZGI2XkEyXkFqcGc@._V1_.jpg
 releaseYear: 2025
+api: Web Components API
 ---
 ### **Title: Heritage Blueprint Components**
 

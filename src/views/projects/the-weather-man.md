@@ -1,6 +1,7 @@
 ---
 imageUrl: 'https://upload.wikimedia.org/wikipedia/en/c/cb/Weather_man.jpg'
 releaseYear: 2005
+api: Insertable Streams API
 ---
 ### Title: "The Weather Man's Interactive Forecast with Insertable Streams API"
 **Level:** Advanced (Secure context required: https:// or http://localhost)

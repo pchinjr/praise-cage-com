@@ -1,6 +1,7 @@
 ---
 imageUrl: 'https://upload.wikimedia.org/wikipedia/en/8/8e/Matchstick_Men.jpg'
 releaseYear: 2003
+api: Intersection Observer API
 ---
 ### Title: "Matchstick Men Monitoring: Intersection Observer API"
 

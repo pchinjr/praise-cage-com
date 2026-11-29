@@ -1,6 +1,7 @@
 ---
 imageUrl: 'https://upload.wikimedia.org/wikipedia/en/1/1c/FaceOff_poster.jpg'
 releaseYear: 1997
+api: Permissions API
 ---
 ### Title: **"Identity Access: Permissions Gateway"**
 

@@ -1,6 +1,7 @@
 ---
 imageUrl: 'https://upload.wikimedia.org/wikipedia/en/b/b1/Poster_Renfield.jpg'
 releaseYear: 2023
+api: Intersection Observer API
 ---
 ### **Title: Vampiric Views with Renfield and Intersection Observer API**
 

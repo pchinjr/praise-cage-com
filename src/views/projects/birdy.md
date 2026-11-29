@@ -1,6 +1,7 @@
 ---
 imageUrl: 'https://media.senscritique.com/media/000019240695/0/birdy.jpg'
 releaseYear: 1984
+api: Geolocation API
 ---
 ### Title: **"Birdy's Flight Paths: A Geolocation Journey"**
 

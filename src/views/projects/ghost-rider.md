@@ -1,6 +1,7 @@
 ---
 imageUrl: 'https://upload.wikimedia.org/wikipedia/en/7/71/GhostRiderBigPoster.jpg'
 releaseYear: 2007
+api: Device Memory API
 ---
 ### Title: "Ghost Rider: Memory on Fire with Device Memory API"
 
