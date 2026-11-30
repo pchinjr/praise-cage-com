@@ -2,6 +2,7 @@
 imageUrl: 'https://upload.wikimedia.org/wikipedia/en/f/f7/Racing_with_the_moon.jpg'
 releaseYear: 1984
 api: Web Speech API
+genres: [Comedy, Drama, Romance]
 ---
 
 ### Title: **"Whispers of the Past: Narrated Scenes from Racing with the Moon"**

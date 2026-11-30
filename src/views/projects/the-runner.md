@@ -3,6 +3,7 @@ imageUrl: >-
   https://m.media-amazon.com/images/M/MV5BYzgzYzVhY2QtNjIzNi00Zjk5LWE1ZmQtYmJkNGY3YmExNDdlXkEyXkFqcGc@._V1_.jpg
 releaseYear: 1999
 api: Fetch API
+genres: [Crime, Drama, Thriller]
 ---
 ### **Title: Crisis Response Data Wall**
 

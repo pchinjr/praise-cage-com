@@ -2,6 +2,7 @@
 imageUrl: 'https://upload.wikimedia.org/wikipedia/en/3/30/Kick-Ass_film_poster.jpg'
 releaseYear: 2010
 api: Wake Lock API
+genres: [Action, Comedy, Crime]
 ---
 ### Title: "Kick-Ass: Power-Boosted Experience with Screen Wake Lock API"
 

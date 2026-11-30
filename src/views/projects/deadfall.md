@@ -2,6 +2,7 @@
 imageUrl: 'https://upload.wikimedia.org/wikipedia/en/8/8d/Deadfall-movie.jpg'
 releaseYear: 1993
 api: Web MIDI API
+genres: [Crime, Drama]
 ---
 ### Title: **"Synth Heist: Musical Codes"**
 

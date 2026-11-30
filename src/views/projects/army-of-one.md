@@ -2,6 +2,7 @@
 imageUrl: 'https://upload.wikimedia.org/wikipedia/en/d/da/Army_of_One.jpeg'
 releaseYear: 2016
 api: Web Components API
+genres: [Biography, Comedy, Crime]
 ---
 ### **Title: Mission Impossible with Army of One and Web Components**
 

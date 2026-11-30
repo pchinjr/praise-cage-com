@@ -3,6 +3,7 @@ imageUrl: >-
   https://upload.wikimedia.org/wikipedia/en/e/ea/Bangkok_dangerous_2008_poster.jpg
 releaseYear: 2008
 api: CSS Properties and Values API
+genres: [Action, Crime, Thriller]
 ---
 ### Title: "Bangkok Dangerous: Dynamic Styles with CSS Properties and Values API"
 

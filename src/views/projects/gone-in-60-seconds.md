@@ -3,6 +3,7 @@ imageUrl: >-
   https://m.media-amazon.com/images/M/MV5BMTIwMzExNDEwN15BMl5BanBnXkFtZTYwODMxMzg2._V1_.jpg
 releaseYear: 2000
 api: Intersection Observer API
+genres: [Action, Crime, Thriller]
 ---
 ### Title: **"SpeedWatch: Car Heist Surveillance"**
 

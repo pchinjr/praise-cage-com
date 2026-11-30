@@ -3,6 +3,7 @@ imageUrl: >-
   https://m.media-amazon.com/images/M/MV5BNmEzZjIzYzQtOGI0MS00NmQ5LWFmYjktYTEwNTUxNDhmY2IzXkEyXkFqcGc%40._V1_.jpg
 releaseYear: 1999
 api: DOM API
+genres: [Crime, Drama, Mystery]
 ---
 
 ### Title: **"Shadow Trace: Digital Footprint Analyzer"**

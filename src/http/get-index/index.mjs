@@ -48,15 +48,14 @@ export async function handler(req) {
     return clean.length > 140 ? `${clean.slice(0, 137).trim()}…` : clean;
   }
 
-  function buildCard({ title, fileName, imageUrl, synopsis, releaseYear, api, number }) {
+  function buildCard({ title, fileName, imageUrl, synopsis, releaseYear, api, genres = [], number }) {
     const hasImage = Boolean(imageUrl);
     const posterContent = hasImage
       ? `<img src="${imageUrl}" alt="${title} poster" loading="lazy">`
       : `<div class="placeholder-poster" role="img" aria-label="Coming soon placeholder for ${title}">
           <span>Coming Soon</span>
         </div>`;
-    return `<style>.controls .control{display:none}.controls{gap:0}.sort-select{border:0;background:transparent;color:#121212;font:inherit;font-weight:800;letter-spacing:.06em;text-transform:uppercase;cursor:pointer;padding:8px 24px 8px 0}</style><script>document.addEventListener('DOMContentLoaded',()=>{const sort=document.querySelector('.sort');if(!sort||sort.dataset.selectReady)return;sort.dataset.selectReady='true';const select=document.createElement('select');select.className='sort-select';select.innerHTML='<option value="year">SORT: RELEASE YEAR</option><option value="alpha">SORT: A–Z</option>';sort.replaceWith(select);const grid=document.querySelector('.movie-gallery');select.addEventListener('change',()=>{const cards=[...grid.querySelectorAll('.movie-card')];cards.sort((a,b)=>select.value==='alpha'?a.dataset.title.localeCompare(b.dataset.title,undefined,{numeric:true}):Number(b.dataset.year)-Number(a.dataset.year));cards.forEach(card=>grid.appendChild(card))})});</script>
-      <article class="movie-card${hasImage ? "" : " placeholder"}" data-title="${title.toLowerCase()}" data-year="${releaseYear || 0}">
+    return `<article class="movie-card${hasImage ? "" : " placeholder"}" data-title="${escapeHtml(title.toLowerCase())}" data-year="${releaseYear || 0}" data-genres="${escapeHtml(genres.join('|'))}">
         <a href="/project/${fileName}" class="movie-card-link">
           <div class="poster">
             ${posterContent}
@@ -91,6 +90,7 @@ export async function handler(req) {
               synopsis,
               releaseYear: data.releaseYear,
               api: data.api,
+              genres: Array.isArray(data.genres) ? data.genres : [],
             };
           })
       );
@@ -100,6 +100,8 @@ export async function handler(req) {
       const sortedProjects = [...projects].sort((a, b) => a.title.localeCompare(b.title));
       const sortedCards = sortedProjects
         .map((project) => buildCard({ ...project, number: timelineNumbers.get(project.fileName) }));
+      const genres = [...new Set(sortedProjects.flatMap((project) => project.genres))].sort((a, b) => a.localeCompare(b));
+      const genreOptions = genres.map((genre) => `<option value="${escapeHtml(genre)}">${escapeHtml(genre)}</option>`).join("");
       const apiGroups = new Map();
       for (const project of sortedProjects) {
         const api = (project.api || "").trim() || "Not specified";
@@ -110,8 +112,7 @@ export async function handler(req) {
         .sort(([a], [b]) => a.localeCompare(b))
         .map(([api, groupedProjects]) => `<section class="api-group"><h2>${escapeHtml(api)}</h2><ul>${groupedProjects.map((project) => `<li><a href="/project/${encodeURIComponent(project.fileName)}">${escapeHtml(project.title)}</a></li>`).join("")}</ul></section>`)
         .join("");
-
-      return `<section class="movie-gallery" aria-label="Movie project list">${sortedCards.join("")}</section><section class="api-directory" id="apis" aria-label="Projects grouped by web API"><h1>WEB APIS</h1><div class="api-groups">${apiDirectory}</div></section><script>(function(){const sort=document.querySelector('.sort'),grid=document.querySelector('.movie-gallery');if(!sort||!grid)return;let mode='year';sort.setAttribute('role','button');sort.setAttribute('tabindex','0');sort.setAttribute('aria-label','Toggle sort order');const update=()=>{const cards=[...grid.querySelectorAll('.movie-card')];cards.sort((a,b)=>mode==='alpha'?a.dataset.title.localeCompare(b.dataset.title,undefined,{numeric:true}):Number(b.dataset.year)-Number(a.dataset.year));cards.forEach(card=>grid.appendChild(card));sort.firstChild.textContent=mode==='alpha'?'SORT: A–Z ':'SORT: RELEASE YEAR ';};sort.addEventListener('click',()=>{mode=mode==='year'?'alpha':'year';update()});sort.addEventListener('keydown',event=>{if(event.key==='Enter'||event.key===' '){event.preventDefault();sort.click()}});update()})();</script>`;
+      return `<section class="movie-gallery" aria-label="Movie project list">${sortedCards.join("")}</section><section class="api-directory" id="apis" aria-label="Projects grouped by web API"><h1>WEB APIS</h1><div class="api-groups">${apiDirectory}</div></section><script>(function(){const grid=document.querySelector('.movie-gallery'),sort=document.querySelector('.sort-select'),controls=document.querySelector('.controls');if(!grid||!sort||!controls)return;const genre=document.createElement('select');genre.className='genre-select';genre.setAttribute('aria-label','Filter films by genre');genre.innerHTML='<option value="">ALL GENRES</option>${genreOptions}';controls.insertBefore(genre,sort);const update=()=>{const cards=[...grid.querySelectorAll('.movie-card')];cards.sort((a,b)=>sort.value==='alpha'?a.dataset.title.localeCompare(b.dataset.title,undefined,{numeric:true}):Number(b.dataset.year)-Number(a.dataset.year)||a.dataset.title.localeCompare(b.dataset.title,undefined,{numeric:true}));cards.forEach(card=>{grid.appendChild(card);const tags=(card.dataset.genres||'').split('|');card.hidden=Boolean(genre.value)&&!tags.includes(genre.value)});};genre.addEventListener('change',update);sort.addEventListener('change',update);update()})();</script>`;
     } catch (error) {
       console.error("Error reading project files:", error);
       return "<p>Error loading projects</p>";
@@ -129,9 +130,6 @@ export async function handler(req) {
     },
     body: layout({
       links,
-      heroImageUrl: process.env.ARC_STORAGE_PUBLIC_PRAISE_CAGE_COM_ASSETS
-        ? `https://${process.env.ARC_STORAGE_PUBLIC_PRAISE_CAGE_COM_ASSETS}.s3.${process.env.AWS_REGION || "us-east-1"}.amazonaws.com/cage-hero-portrait.png`
-        : "/_static/assets/cage-hero-portrait.png",
     }),
   };
 }

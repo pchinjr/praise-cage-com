@@ -3,6 +3,7 @@ imageUrl: >-
   https://m.media-amazon.com/images/M/MV5BYjFlYWYzOTktZTczMC00NzU5LThiN2EtNDc0ODYwZTg4MGMwXkEyXkFqcGc@._V1_.jpg
 releaseYear: 2015
 api: Local Storage API
+genres: [Action, Adventure, Drama]
 ---
 ### **Title: Northern Resilience Log**
 

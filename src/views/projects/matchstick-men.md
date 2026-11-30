@@ -2,6 +2,7 @@
 imageUrl: 'https://upload.wikimedia.org/wikipedia/en/8/8e/Matchstick_Men.jpg'
 releaseYear: 2003
 api: Intersection Observer API
+genres: [Comedy, Crime, Drama]
 ---
 ### Title: "Matchstick Men Monitoring: Intersection Observer API"
 

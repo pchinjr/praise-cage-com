@@ -2,6 +2,7 @@
 imageUrl: 'https://upload.wikimedia.org/wikipedia/en/3/36/Jiu_Jitsu_film_poster.png'
 releaseYear: 2020
 api: Web MIDI API
+genres: [Action, Sci-Fi, Thriller]
 ---
 ### **Title: Rhythmic Combat with Jiu Jitsu and Web MIDI API**
 

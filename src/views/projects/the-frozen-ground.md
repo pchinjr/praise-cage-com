@@ -2,6 +2,7 @@
 imageUrl: 'https://upload.wikimedia.org/wikipedia/en/2/24/The_Frozen_Ground_poster.jpg'
 releaseYear: 2013
 api: Clipboard API
+genres: [Biography, Crime, Drama]
 ---
 ### **Title: Frozen Notes with The Frozen Ground and Clipboard API**
 **Level:** Intermediate (Secure context required: https:// or http://localhost)

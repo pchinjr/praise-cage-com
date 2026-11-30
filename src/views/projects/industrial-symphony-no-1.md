@@ -3,6 +3,7 @@ imageUrl: >-
   https://m.media-amazon.com/images/M/MV5BM2UzNTBjMzQtYmE0MC00YmVjLWE5OWQtMzc0NDY2NGZlYjMzXkEyXkFqcGc@._V1_.jpg
 releaseYear: 1990
 api: Web Audio API
+genres: [Musical]
 ---
 ### **Title: Surreal Soundstage Sequencer**
 

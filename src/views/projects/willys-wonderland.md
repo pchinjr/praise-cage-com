@@ -2,6 +2,7 @@
 imageUrl: 'https://img.aullidos.com/imagenes/caratulas/willys-wonderland.jpg'
 releaseYear: 2021
 api: Console API
+genres: [Action, Comedy, Horror]
 ---
 ### **Title: Animatronic Battle Logs with Willy's Wonderland and Console API**
 

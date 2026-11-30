@@ -2,6 +2,7 @@
 imageUrl: 'https://upload.wikimedia.org/wikipedia/en/e/ea/The_Trust_poster.jpg'
 releaseYear: 2016
 api: WebOTP API
+genres: [Action, Crime, Drama]
 ---
 ### **Title: Trustworthy Access with The Trust and WebOTP API**
 

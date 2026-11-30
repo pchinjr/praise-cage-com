@@ -14,7 +14,6 @@
   "dependencies": {
     "@architect/architect": "^12.0.0",
     "@architect/functions": "^8.1.9",
-    "@architect/plugin-storage-public": "^1.0.2",
     "@architect/sandbox": "^9.0.0",
     "@aws-lite/s3": "^0.1.21",
     "@ticketplushq/arc-plugin-s3rver": "^1.0.3",

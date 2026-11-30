@@ -2,6 +2,7 @@
 imageUrl: 'https://upload.wikimedia.org/wikipedia/en/c/c6/Dog_Eat_Dog_%282016_film%29.jpg'
 releaseYear: 2016
 api: UI Events API
+genres: [Action, Crime, Thriller]
 ---
 ### **Title: Eventful Escape with Dog Eat Dog and UI Events**
 

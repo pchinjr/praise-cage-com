@@ -2,6 +2,7 @@
 imageUrl: 'https://upload.wikimedia.org/wikipedia/en/5/54/Firebirdsposter.jpg'
 releaseYear: 1990
 api: Battery API
+genres: [Action, Adventure]
 ---
 ### Title: **"Combat Charge: Tactical Energy Management"**
 

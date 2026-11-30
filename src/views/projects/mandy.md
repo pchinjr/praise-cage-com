@@ -2,6 +2,7 @@
 imageUrl: 'https://upload.wikimedia.org/wikipedia/en/9/9a/Mandy_%282018_film%29.png'
 releaseYear: 2018
 api: Pointer Events API
+genres: [Action, Fantasy, Horror]
 ---
 ### **Title: Vengeful Shadows with Mandy and Pointer Events**
 

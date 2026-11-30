@@ -2,6 +2,7 @@
 imageUrl: 'https://upload.wikimedia.org/wikipedia/en/6/60/Wild_at_Heart_film_poster.jpg'
 releaseYear: 1990
 api: Device Memory API
+genres: [Crime, Drama, Thriller]
 ---
 ### Title: **"Reckless Roads: Navigate with Heart"**
 

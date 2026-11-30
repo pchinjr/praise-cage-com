@@ -3,6 +3,7 @@ imageUrl: >-
   https://upload.wikimedia.org/wikipedia/en/8/88/Kill_Chain_%28film%29_poster.jpg
 releaseYear: 2019
 api: Background Sync API
+genres: [Action, Crime, Drama]
 ---
 ### **Title: Silent Sync with Kill Chain and Background Sync API**
 **Level:** Intermediate (Secure context required: https:// or http://localhost)

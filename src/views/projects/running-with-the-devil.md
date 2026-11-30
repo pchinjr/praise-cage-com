@@ -3,6 +3,7 @@ imageUrl: >-
   https://upload.wikimedia.org/wikipedia/en/2/25/Running_with_the_Devil_poster.jpg
 releaseYear: 2019
 api: Notifications API
+genres: [Crime, Drama, Thriller]
 ---
 ### **Title: Criminal Alerts with Running with the Devil and Web Notifications API**
 **Level:** Intermediate (Secure context required: https:// or http://localhost)

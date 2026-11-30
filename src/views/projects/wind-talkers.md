@@ -2,6 +2,7 @@
 imageUrl: 'https://www.moviemeter.com/images/cover/0/953.jpg?cb=1366924846'
 releaseYear: 2002
 api: Counter Styles API
+genres: [Action, Drama, War]
 ---
 ### Title: **"CodeGuard: Cryptic Counter Tracker"**
 

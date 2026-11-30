@@ -3,6 +3,7 @@ imageUrl: >-
   https://m.media-amazon.com/images/M/MV5BZTk5Njg4NzYtOTg5MC00NTU5LTlmMDctOGIyNjc3YmQ1YWNiXkEyXkFqcGc@._V1_.jpg
 releaseYear: 1989
 api: Resize Observer API
+genres: [Drama, War]
 ---
 ### Title: **"Measured Moments: Time to Resize"**
 

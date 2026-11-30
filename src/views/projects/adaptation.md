@@ -2,6 +2,7 @@
 imageUrl: 'https://upload.wikimedia.org/wikipedia/en/5/5e/Adaptation._film.jpg'
 releaseYear: 2002
 api: Badging API
+genres: [Comedy, Drama]
 ---
 
 ### Title: "Adaptation Achievements: Badging API with 'Adaptation'"

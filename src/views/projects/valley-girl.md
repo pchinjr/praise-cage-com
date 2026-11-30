@@ -2,6 +2,7 @@
 imageUrl: 'https://upload.wikimedia.org/wikipedia/en/c/c8/Valley_girl_poster.jpg'
 releaseYear: 1983
 api: IndexedDB API
+genres: [Comedy, Romance]
 ---
 
 ### Title: 

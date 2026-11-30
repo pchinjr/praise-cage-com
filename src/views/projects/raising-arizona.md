@@ -2,6 +2,7 @@
 imageUrl: 'https://upload.wikimedia.org/wikipedia/en/3/31/Raising-Arizona-Poster.jpg'
 releaseYear: 1987
 api: IndexedDB API
+genres: [Comedy, Crime]
 ---
 ### Title: **Desert Data Heist: Indexed Arizona**
 

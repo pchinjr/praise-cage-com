@@ -3,6 +3,7 @@ imageUrl: >-
   https://upload.wikimedia.org/wikipedia/en/7/7c/The_Ant_Bully_theatrical_poster.jpg
 releaseYear: 2006
 api: Web Speech API
+genres: [Adventure, Animation, Comedy, Family, Fantasy]
 ---
 
 ### Title: "The Ant Whisperer: Command the Colony with Web Speech API"

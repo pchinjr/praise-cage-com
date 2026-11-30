@@ -2,6 +2,7 @@
 imageUrl: 'https://upload.wikimedia.org/wikipedia/en/7/7b/Grindhouse_%282007%29.png'
 releaseYear: 2007
 api: Media Session API
+genres: [Horror, Thriller]
 ---
 ### Title: "Grindhouse Audio Experience: Interactive Media Control with Media Session API"
 

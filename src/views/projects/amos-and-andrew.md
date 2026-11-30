@@ -3,6 +3,7 @@ imageUrl: >-
   https://m.media-amazon.com/images/M/MV5BNWE3ODk2YmEtNDhiMC00OTE0LWIyNzctYjkxZDllNjY1NzIyXkEyXkFqcGc@._V1_.jpg
 releaseYear: 1993
 api: Sensor API
+genres: [Action, Comedy, Crime]
 ---
 ### Title: **"Misunderstood Movements: A Sensor-Driven Story"**
 

@@ -3,6 +3,7 @@ imageUrl: >-
   https://m.media-amazon.com/images/M/MV5BMTUzNjQ2MTY5NV5BMl5BanBnXkFtZTgwOTAzNTQxNDM@._V1_.jpg
 releaseYear: 2017
 api: Intersection Observer API
+genres: [Crime, Drama, Mystery]
 ---
 ### **Title: Shadow Corridor Monitor**
 

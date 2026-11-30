@@ -2,6 +2,7 @@
 imageUrl: 'https://upload.wikimedia.org/wikipedia/en/d/d9/AScoretoSettle.jpg'
 releaseYear: 2019
 api: Clipboard API
+genres: [Action, Crime, Drama]
 ---
 ### **Title: Vengeful Notes with A Score to Settle and Clipboard API**
 **Level:** Intermediate (Secure context required: https:// or http://localhost)

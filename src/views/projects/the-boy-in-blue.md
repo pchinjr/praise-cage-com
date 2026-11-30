@@ -3,6 +3,7 @@ imageUrl: >-
   https://m.media-amazon.com/images/M/MV5BODliOTZmNTYtODk2OC00ZjQ0LTljZGEtNTViZjJkNjhlNmMzXkEyXkFqcGc@._V1_.jpg
 releaseYear: 1986
 api: Wake Lock API
+genres: [Biography, Drama, Sport]
 ---
 ### Title: **Rowing Towards Glory: Wakeful Waters**
 

@@ -3,6 +3,7 @@ imageUrl: >-
   https://m.media-amazon.com/images/M/MV5BOGQ0YzA4ZTAtZjlmYS00ZGU3LTg2MGItYmI2MzQ5MDY4YWE3XkEyXkFqcGc@._V1_.jpg
 releaseYear: 2026
 api: Canvas API
+genres: [Biography, Comedy, Drama]
 ---
 ### **Title: Franchise Field Visualizer**
 

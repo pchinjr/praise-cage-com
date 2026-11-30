@@ -2,6 +2,7 @@
 imageUrl: 'https://upload.wikimedia.org/wikipedia/en/c/ca/Snowden_film_poster.jpg'
 releaseYear: 2016
 api: Houdini API
+genres: [Biography, Crime, Drama]
 ---
 ### **Title: Secure Shadows with Snowden and Houdini API**
 

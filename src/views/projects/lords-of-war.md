@@ -2,6 +2,7 @@
 imageUrl: 'https://upload.wikimedia.org/wikipedia/en/9/92/Lordofwar.jpg'
 releaseYear: 2027
 api: Handle API
+genres: [Action, Crime, Thriller]
 ---
 ### **Title: Arms Route Risk Monitor**
 

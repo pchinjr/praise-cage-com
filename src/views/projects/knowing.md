@@ -2,6 +2,7 @@
 imageUrl: 'https://upload.wikimedia.org/wikipedia/en/0/08/Knowingposter08.jpg'
 releaseYear: 2009
 api: Console API
+genres: [Mystery, Sci-Fi, Thriller]
 ---
 ### Title: "Knowing the Console: Uncovering Data with the Console API"
 

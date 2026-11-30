@@ -2,6 +2,7 @@
 imageUrl: 'https://upload.wikimedia.org/wikipedia/en/1/1d/Conairinternational.jpg'
 releaseYear: 2010
 api: Device Memory API
+genres: [Action, Crime, Thriller]
 ---
 ### Title: **"Flight Load: Adaptive Content Delivery"**
 

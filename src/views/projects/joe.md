@@ -2,6 +2,7 @@
 imageUrl: 'https://upload.wikimedia.org/wikipedia/en/3/3c/Joe_%282013_film%29_poster.jpg'
 releaseYear: 2013
 api: Geometry Interfaces API
+genres: [Crime, Drama, Thriller]
 ---
 ### **Title: Geometric Justice with Joe and Geometry Interfaces**
 

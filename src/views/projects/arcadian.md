@@ -2,6 +2,7 @@
 imageUrl: 'https://upload.wikimedia.org/wikipedia/en/c/ce/Arcadian_%282024%29_poster.jpg'
 releaseYear: 2023
 api: Canvas API
+genres: [Action, Drama, Horror]
 ---
 ### **Title: Arcadian Landscapes with Arcadian and Canvas API**
 

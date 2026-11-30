@@ -2,6 +2,7 @@
 imageUrl: 'https://upload.wikimedia.org/wikipedia/en/1/1e/Worldtrade.jpg'
 releaseYear: 2006
 api: Web Storage API
+genres: [Drama, History, Thriller]
 ---
 ### Title: **"Rescue Operations Log: A Tribute to World Trade Center with Storage API"**
 

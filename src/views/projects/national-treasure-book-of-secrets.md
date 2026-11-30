@@ -2,6 +2,7 @@
 imageUrl: 'https://upload.wikimedia.org/wikipedia/en/8/80/Book_of_secrets_post.jpg'
 releaseYear: 2007
 api: WebOTP API
+genres: [Action, Adventure, Mystery]
 ---
 ### Title: "Treasure Hunt: Unlock Secrets with WebOTP API"
 **Level:** Intermediate (Secure context required: https:// or http://localhost)

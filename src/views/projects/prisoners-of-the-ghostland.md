@@ -2,6 +2,7 @@
 imageUrl: 'https://upload.wikimedia.org/wikipedia/en/e/e9/Prisoners_of_the_Ghostland.jpg'
 releaseYear: 2021
 api: File API
+genres: [Fantasy, Horror, Thriller]
 ---
 ### **Title: Ghostland Files with Prisoners of the Ghostland and File API**
 

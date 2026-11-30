@@ -2,6 +2,7 @@
 imageUrl: 'https://upload.wikimedia.org/wikipedia/en/e/e1/City_Of_Angels.jpg'
 releaseYear: 1998
 api: Font Loading API
+genres: [Drama, Fantasy, Romance]
 ---
 ### Title: **"Heavenly Scripts: Angelic Font Styler"**
 

@@ -3,6 +3,7 @@ imageUrl: >-
   https://m.media-amazon.com/images/M/MV5BNDE4MzljNmYtY2M0Mi00YzMyLTgyMjAtYTA5ZmUyN2IwYWQzXkEyXkFqcGc@._V1_.jpg
 releaseYear: 1986
 api: Local Storage API
+genres: [Comedy, Drama, Sport]
 ---
 ### **Title: Comeback Coach: Playbook Planner**
 

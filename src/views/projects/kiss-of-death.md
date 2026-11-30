@@ -3,6 +3,7 @@ imageUrl: >-
   https://m.media-amazon.com/images/M/MV5BNWYxNGZjMDgtOWRjMC00NTYwLWIwZjAtNjJlYmQ3MmZmOWQzXkEyXkFqcGc@._V1_.jpg
 releaseYear: 1995
 api: UI Events API
+genres: [Crime, Drama, Thriller]
 ---
 ### Title: **"Criminal Clues: Interactive Crime Scene"**
 

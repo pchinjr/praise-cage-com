@@ -2,6 +2,7 @@
 imageUrl: 'https://upload.wikimedia.org/wikipedia/en/b/b8/Pay_The_Ghost_Poster.jpg'
 releaseYear: 2015
 api: Web Speech API
+genres: [Horror, Mystery]
 ---
 ### **Title: Speak to the Spirits with Pay the Ghost and Web Speech API**
 

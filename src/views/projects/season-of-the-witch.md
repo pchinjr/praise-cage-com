@@ -2,6 +2,7 @@
 imageUrl: 'https://upload.wikimedia.org/wikipedia/en/b/b0/Season_of_the_Witch.jpg'
 releaseYear: 2011
 api: Houdini API
+genres: [Action, Adventure, Fantasy]
 ---
 ### Title: "Season of the Witch: Enchanted Web Animations with Houdini API"
 

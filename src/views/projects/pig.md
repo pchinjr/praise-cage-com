@@ -3,6 +3,7 @@ imageUrl: >-
   https://m.media-amazon.com/images/M/MV5BMDlhN2E1ODUtNzNlZi00NWE4LTlhMDAtOThjNmY1MDkwYTVkXkEyXkFqcGc@._V1_.jpg
 releaseYear: 2021
 api: Speech Synthesis API
+genres: [Drama, Mystery]
 ---
 ### **Title: Forager Flavor Notes**
 

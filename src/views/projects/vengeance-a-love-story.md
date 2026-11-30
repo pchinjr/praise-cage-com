@@ -3,6 +3,7 @@ imageUrl: >-
   https://upload.wikimedia.org/wikipedia/en/3/3d/Vengeance_A_Love_Story_poster.jpg
 releaseYear: 2017
 api: CSS Object Model API
+genres: [Action, Adventure, Crime]
 ---
 ### **Title: Dynamic Vengeance with Vengeance: A Love Story and CSSOM**
 

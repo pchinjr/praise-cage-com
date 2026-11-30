@@ -2,6 +2,7 @@
 imageUrl: 'https://image.tmdb.org/t/p/original/fuiLIXVvqLhfMpwL8y2Q220uoBN.jpg'
 releaseYear: 1988
 api: Streams API
+genres: [Comedy, Crime, Fantasy]
 ---
 ### Title: **"Nightly Narratives: A Vampire's Stream"**
 **Level:** Intermediate (Secure context required: https:// or http://localhost)

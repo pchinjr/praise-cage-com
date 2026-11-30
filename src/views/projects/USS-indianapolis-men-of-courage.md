@@ -3,6 +3,7 @@ imageUrl: >-
   https://upload.wikimedia.org/wikipedia/en/4/48/USS_Indianapolis_Men_of_Courage_poster.jpg
 releaseYear: 2016
 api: WebGL API
+genres: [Action, Drama, History]
 ---
 ### **Title: Sea of Courage with USS Indianapolis: Men of Courage and WebGL**
 

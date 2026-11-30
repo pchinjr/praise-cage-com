@@ -2,6 +2,7 @@
 imageUrl: 'https://upload.wikimedia.org/wikipedia/en/e/e0/Astro_boy_ver7.jpg'
 releaseYear: 2009
 api: Storage Access API
+genres: [Action, Adventure, Animation]
 ---
 ### Title: "Astro Boy: Secure Data Storage with Storage Access API"
 
