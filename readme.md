@@ -72,8 +72,31 @@ npm start
 
 ## Deployment
 
-Deployment instructions using the Architect Framework:
+Run the local Architect sandbox during development:
+
+```sh
+npx arc sandbox
 ```
+
+Deploy to production with the AWS SSO role profile:
+
+```sh
+node scripts/deploy-production.mjs
+```
+
+The helper logs in with the AWS CLI profile `AdministratorAccess-837132623653`, exports its short-lived SSO credentials, and runs `npx arc deploy --production` using Architect's `default` profile. Architect 12 does not read this AWS SSO profile directly, so the helper places the exported credentials in a permission-restricted temporary credentials file and removes it when the deploy exits. It does not write credentials to the normal AWS config or credentials files.
+
+To use another configured SSO profile, pass its name:
+
+```sh
+node scripts/deploy-production.mjs YOUR_AWS_PROFILE
+```
+
+The AWS CLI must be installed and the selected SSO profile must already be configured. The script opens the AWS SSO authorization flow before deploying.
+
+For a non-production deployment using credentials Architect can already resolve, run:
+
+```sh
 npx arc deploy
 ```
 

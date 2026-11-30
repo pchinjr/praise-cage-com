@@ -39,7 +39,10 @@ export async function handler(req) {
     body: Html({
       html: fromFile.html,
       title: projectTitle,
-      imageUrl: fromFile.frontmatter.imageUrl
+      imageUrl: fromFile.frontmatter.imageUrl,
+      releaseYear: fromFile.frontmatter.releaseYear,
+      api: fromFile.frontmatter.api,
+      genres: Array.isArray(fromFile.frontmatter.genres) ? fromFile.frontmatter.genres : [],
     })
   };
 }
